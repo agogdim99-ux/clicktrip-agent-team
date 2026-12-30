@@ -1,0 +1,112 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 맛집 탐방 1일 코스",
+      "stops": [
+        {
+          "name": "博多らーめん Shin-Shin 天神本店",
+          "lat": 33.5927624,
+          "lng": 130.3968928,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-03:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 깔끔한 돈코츠 라멘과 볶음밥이 인기인 맛집",
+          "source_url": "https://travelcockpit.kr/course/fukuoka/food",
+          "role": "맛집",
+          "start": "11:30",
+          "end": "13:00",
+          "in_candidates": true
+        },
+        {
+          "name": "카페 델 솔",
+          "lat": 33.5877304,
+          "lng": 130.3965793,
+          "cost_jpy": 1200,
+          "opening_hours": "11:00-19:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "폭신하고 달콤한 수플레 팬케이크와 커피를 즐길 수 있는 인기 카페",
+          "source_url": "https://www.youtube.com/watch?v=zB_I5S1_3og",
+          "role": "카페·디저트",
+          "start": "13:30",
+          "end": "15:00",
+          "in_candidates": true
+        },
+        {
+          "name": "모츠나베 오오야마 본점",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-23:00",
+          "closed_days": "",
+          "reservation_needed": true,
+          "reason": "진한 미소된장 베이스의 모츠나베가 대표인 저녁 식사 맛집",
+          "source_url": "https://travelcockpit.kr/course/fukuoka/food",
+          "role": "맛집",
+          "start": "18:00",
+          "end": "20:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 53220,
+      "spent_jpy": 4700,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "오호리 공원"
+        },
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "櫛田神社"
+        },
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "福岡タワー"
+        },
+        {
+          "day": 1,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        }
+      ],
+      "candidates_found": 5,
+      "candidates_valid": 2
+    },
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "이동이 너무 김",
+          "detail": "약 53220분 (상한 120분)"
+        }
+      ],
+      "candidates_found": 3,
+      "candidates_valid": 3
+    }
+  ],
+  "tokens": 58939,
+  "searches": 1,
+  "coord_lookups": 12,
+  "error": "",
+  "total_seconds": 87.7
+}

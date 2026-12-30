@@ -1,0 +1,171 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "tasks": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 맞게 맛집 후보 4곳을 찾아주세요."
+    }
+  ],
+  "results": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 맞게 맛집 후보 4곳을 찾아주세요.",
+      "started": 1798608275.0244045,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "하카타 잇소 (Hakata Issou)",
+          "lat": 33.5863665,
+          "lng": 130.4251099,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-24:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 진하고 깊은 '카푸치노 돈코츠' 스타일의 라멘으로 현지인과 여행객 모두에게 사랑받는 로컬 맛집입니다.",
+          "source_url": "https://zayeon2.com?p=666"
+        },
+        {
+          "name": "효탄스시 (Hyotan Sushi)",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-14:30, 17:00-20:30",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "신선한 네타와 큼직한 회 크기로 텐진 지역에서 가성비와 맛을 모두 잡은 유명 스시 전문점입니다.",
+          "source_url": "https://blog.naver.com/PostView.naver?blogId=yleedo&logNo=224424483082"
+        },
+        {
+          "name": "키와미야 함바그 텐진점 (Kiwamiya)",
+          "lat": 33.586899,
+          "lng": 130.3948038,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "개인 화로에 직접 원하는 만큼 구워 먹는 육즙 가득한 함바그로, 텐진 방문 시 꼭 들러야 할 미식 코스입니다.",
+          "source_url": "https://zayeon2.com?p=666"
+        },
+        {
+          "name": "규카츠 모토무라 텐진 (Motomura Gyukatsu)",
+          "lat": 33.5875033,
+          "lng": 130.3964382,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "겉은 바삭하고 속은 부드러운 소고기 규카츠를 개인 돌판에 취향껏 구워 먹을 수 있는 인기 맛집입니다.",
+          "source_url": "https://blog.naver.com/PostView.naver?blogId=yleedo&logNo=224424483082"
+        }
+      ],
+      "not_found": "",
+      "searches": 1,
+      "coord_lookups": 5,
+      "tokens": 11519,
+      "error": "",
+      "ended": 1798608302.1913242,
+      "seen_urls": [
+        "https://blog.naver.com/PostView.naver?blogId=yleedo&logNo=224424483082",
+        "https://m.blog.naver.com/my50cent/223740459790?recommendCode=2&recommendTrackingCode=2",
+        "https://travelcockpit.kr/course/fukuoka/food",
+        "https://www.instagram.com/reel/DgHJZ7KRXwS",
+        "https://www.youtube.com/watch?v=zB_I5S1_3og",
+        "https://zayeon2.com?p=666"
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 미식 탐방",
+      "stops": [
+        {
+          "name": "하카타 잇소 (Hakata Issou)",
+          "lat": 33.5863665,
+          "lng": 130.4251099,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-24:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 진하고 깊은 '카푸치노 돈코츠' 스타일의 라멘으로 현지인과 여행객 모두에게 사랑받는 로컬 맛집입니다.",
+          "source_url": "https://zayeon2.com?p=666",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:00",
+          "in_candidates": true
+        },
+        {
+          "name": "규카츠 모토무라 텐진 (Motomura Gyukatsu)",
+          "lat": 33.5875033,
+          "lng": 130.3964382,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "겉은 바삭하고 속은 부드러운 소고기 규카츠를 개인 돌판에 취향껏 구워 먹을 수 있는 인기 맛집입니다.",
+          "source_url": "https://blog.naver.com/PostView.naver?blogId=yleedo&logNo=224424483082",
+          "role": "맛집",
+          "start": "13:30",
+          "end": "14:30",
+          "in_candidates": true
+        },
+        {
+          "name": "키와미야 함바그 텐진점 (Kiwamiya)",
+          "lat": 33.586899,
+          "lng": 130.3948038,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "개인 화로에 직접 원하는 만큼 구워 먹는 육즙 가득한 함바그로, 텐진 방문 시 꼭 들러야 할 미식 코스입니다.",
+          "source_url": "https://zayeon2.com?p=666",
+          "role": "맛집",
+          "start": "18:00",
+          "end": "19:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 24,
+      "spent_jpy": 5000,
+      "unverified": []
+    }
+  ],
+  "calls": [
+    {
+      "node": "plan",
+      "tokens": 257,
+      "seconds": 9.9
+    },
+    {
+      "node": "synthesize",
+      "tokens": 1191,
+      "seconds": 5.8
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [],
+      "redo_workers": {},
+      "redo_synthesize": false,
+      "rejected": {}
+    }
+  ],
+  "redone": [],
+  "feedback": "",
+  "next_step": {},
+  "total_seconds": 47.4,
+  "tokens": 12967,
+  "searches": 1,
+  "coord_lookups": 5,
+  "error": ""
+}

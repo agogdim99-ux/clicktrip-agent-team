@@ -1,0 +1,183 @@
+{
+  "request": {
+    "days": 3,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "50~80만 원",
+    "interests": [
+      "맛집",
+      "쇼핑"
+    ],
+    "onsenIncluded": false
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "하카타 맛집 및 캐널시티 쇼핑 코스",
+      "stops": [
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "쇼핑과 분수 쇼를 함께 즐길 수 있는 복합 쇼핑몰",
+          "source_url": "https://www.triptojapan.com/ko/places/canal-city-hakata/DxwOXIF4TsyHC88OUn0hEg",
+          "role": "쇼핑",
+          "start": "14:30",
+          "end": "17:30",
+          "in_candidates": true
+        },
+        {
+          "name": "돈키호테 나카스점",
+          "lat": 33.5937653,
+          "lng": 130.4061002,
+          "cost_jpy": 5000,
+          "opening_hours": "24시간",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "다양한 상품을 저렴하게 구매할 수 있는 24시간 쇼핑 스팟",
+          "source_url": "https://rovelenose.tistory.com/31",
+          "role": "쇼핑",
+          "start": "18:00",
+          "end": "21:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 13,
+      "spent_jpy": 0,
+      "unverified": [
+        "하카타 잇소우 본점"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "텐진 초밥 맛집과 지하상가 쇼핑 코스",
+      "stops": [
+        {
+          "name": "효탄스시",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 2500,
+          "opening_hours": "11:30-14:30, 17:00-20:30",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "신선하고 가성비 좋은 초밥을 즐길 수 있는 텐진 맛집",
+          "source_url": "https://malon7942.tistory.com/219",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "14:00",
+          "in_candidates": true
+        },
+        {
+          "name": "텐진 지하상가",
+          "lat": 33.5909653,
+          "lng": 130.3990514,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "연말연시 외 없음",
+          "reservation_needed": false,
+          "reason": "다양한 상점과 쾌적한 보행 환경을 자랑하는 텐진 쇼핑 명소",
+          "source_url": "https://japanshopping.org/ko/search/shops/detail/27235",
+          "role": "쇼핑",
+          "start": "14:00",
+          "end": "17:00",
+          "in_candidates": true
+        },
+        {
+          "name": "효탄스시",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 2500,
+          "opening_hours": "11:30-14:30, 17:00-20:30",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "신선하고 가성비 좋은 초밥을 즐길 수 있는 텐진 맛집",
+          "source_url": "https://malon7942.tistory.com/219",
+          "role": "맛집",
+          "start": "18:30",
+          "end": "20:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 6,
+      "spent_jpy": 5000,
+      "unverified": []
+    },
+    {
+      "day": 3,
+      "title": "마지막 날 가벼운 쇼핑 및 마무리 코스",
+      "stops": [
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "쇼핑과 분수 쇼를 함께 즐길 수 있는 복합 쇼핑몰",
+          "source_url": "https://www.triptojapan.com/ko/places/canal-city-hakata/DxwOXIF4TsyHC88OUn0hEg",
+          "role": "쇼핑",
+          "start": "10:00",
+          "end": "11:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 0,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "하카타 잇소우 본점"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "장소 중복",
+          "detail": "캐널시티 하카타 와 캐널시티 하카타"
+        }
+      ],
+      "candidates_found": 5,
+      "candidates_valid": 4
+    },
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "하카타 잇소우 본점"
+        },
+        {
+          "day": 2,
+          "kind": "장소 중복",
+          "detail": "효탄스시 와 효탄스시"
+        },
+        {
+          "day": 3,
+          "kind": "장소 중복",
+          "detail": "캐널시티 하카타 와 캐널시티 하카타"
+        }
+      ],
+      "candidates_found": 5,
+      "candidates_valid": 4
+    }
+  ],
+  "tokens": 131691,
+  "searches": 8,
+  "coord_lookups": 21,
+  "error": "",
+  "total_seconds": 99.2
+}

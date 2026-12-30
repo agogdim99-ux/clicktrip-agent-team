@@ -1,0 +1,167 @@
+{
+  "request": {
+    "days": 3,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "50~80만 원",
+    "interests": [
+      "맛집",
+      "쇼핑"
+    ],
+    "onsenIncluded": false
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "텐진·캐널시티 쇼핑과 맛집 탐방",
+      "stops": [
+        {
+          "name": "키와미야 함바그 파르코점",
+          "lat": 33.5907958,
+          "lng": 130.3986074,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "후쿠오카 최고의 인기 함바그 맛집으로 텐진 파르코 백화점 지하 1층에 위치해 접근성과 맛이 뛰어납니다.",
+          "source_url": "https://yangbaeng.tistory.com/entry/%ED%82%A4%EC%99%80%EB%AF%B8%EC%95%BC-%ED%95%A8%EB%B0%94%EA%B7%B8%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%EA%B0%80-%EC%B2%98%EC%9D%8C%EC%9D%B4%EB%9D%BC%EB%A9%B4-%EB%B0%98%EB%93%9C%EC%8B%9C-%EA%B0%80%EC%95%BC%ED%95%A0-%EC%8B%9D%EB%8B%B9",
+          "role": "맛집",
+          "start": "12:30",
+          "end": "14:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 2500,
+      "unverified": [
+        "텐진 지하상가",
+        "캐널시티 하카타"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "오호리공원 레이크뷰와 하카타 쇼핑 및 맛집 코스",
+      "stops": [
+        {
+          "name": "오호리 공원 스타벅스",
+          "lat": 33.5868431,
+          "lng": 130.378203,
+          "cost_jpy": 1200,
+          "opening_hours": "07:00-21:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "아름다운 호수를 바라보며 여유로운 커피 한 잔과 휴식을 즐길 수 있는 인기 카페입니다.",
+          "source_url": "https://sangseek.com/places/fukuoka/ohori-park-fukuoka/ko",
+          "role": "카페·디저트",
+          "start": "10:30",
+          "end": "12:00",
+          "in_candidates": true
+        },
+        {
+          "name": "신신라멘 텐진본점",
+          "lat": 33.5927624,
+          "lng": 130.3968928,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-03:00",
+          "closed_days": "수요일",
+          "reservation_needed": false,
+          "reason": "깔끔하고 담백한 국물로 현지인과 여행객 모두에게 사랑받는 유명 돈코츠 라멘 맛집입니다.",
+          "source_url": "https://pingclab.com/place/shinshin-ramen-tenjin.html",
+          "role": "맛집",
+          "start": "12:30",
+          "end": "14:30",
+          "in_candidates": true
+        },
+        {
+          "name": "이치란 하카타점",
+          "lat": 33.5901116,
+          "lng": 130.4183546,
+          "cost_jpy": 1500,
+          "opening_hours": "09:30-23:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 정통 돈코츠 라멘을 맛볼 수 있는 상징적인 매장입니다.",
+          "source_url": "https://ko.ichiran.com/shop/kyushu/canalcity",
+          "role": "맛집",
+          "start": "19:30",
+          "end": "21:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 17,
+      "spent_jpy": 3700,
+      "unverified": [
+        "아뮤플라자 하카타"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "마지막 날 캐널시티 쇼핑 마무리",
+      "stops": [],
+      "travel_minutes": 0,
+      "spent_jpy": 0,
+      "unverified": [
+        "캐널시티 하카타"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "텐진 지하상가"
+        },
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "캐널시티 하카타"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "아뮤플라자 하카타"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        }
+      ],
+      "candidates_found": 7,
+      "candidates_valid": 4
+    },
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "텐진 지하상가"
+        },
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "캐널시티 하카타"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "아뮤플라자 하카타"
+        },
+        {
+          "day": 3,
+          "kind": "후보에 없는 장소",
+          "detail": "캐널시티 하카타"
+        }
+      ],
+      "candidates_found": 7,
+      "candidates_valid": 4
+    }
+  ],
+  "tokens": 115594,
+  "searches": 8,
+  "coord_lookups": 13,
+  "error": "",
+  "total_seconds": 64.2
+}

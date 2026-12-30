@@ -1,0 +1,191 @@
+{
+  "request": {
+    "days": 3,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "50~80만 원",
+    "interests": [
+      "맛집",
+      "쇼핑"
+    ],
+    "onsenIncluded": false
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "첫째 날: 하카타 감성 맛집과 쇼핑 탐방",
+      "stops": [
+        {
+          "name": "하카타 잇소우 본점",
+          "lat": 33.5863665,
+          "lng": 130.4251099,
+          "cost_jpy": 1100,
+          "opening_hours": "11:00-24:00",
+          "closed_days": "부정기휴무",
+          "reservation_needed": false,
+          "reason": "진한 돈코츠 국물이 매력적인 후쿠오카 대표 라멘 맛집입니다.",
+          "source_url": "https://kr.trip.com/moments/theme/poi-hakata-issou-hakataekihigashi-honten-19854697-restaurant-993134",
+          "role": "맛집",
+          "start": "12:30",
+          "end": "14:00",
+          "in_candidates": true
+        },
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "다양한 상점과 분수 쇼를 즐길 수 있는 복합 쇼핑몰입니다.",
+          "source_url": "https://www.triptojapan.com/ko/places/canal-city-hakata/DxwOXIF4TsyHC88OUn0hEg",
+          "role": "쇼핑",
+          "start": "14:30",
+          "end": "17:30",
+          "in_candidates": true
+        },
+        {
+          "name": "모츠나베 오오야마 KITTE 하카타점",
+          "lat": 33.5888887,
+          "lng": 130.4194425,
+          "cost_jpy": 3500,
+          "opening_hours": "11:00-23:00",
+          "closed_days": "KITTE 하카타 휴관일",
+          "reservation_needed": false,
+          "reason": "고소하고 깊은 맛의 모츠나베를 즐길 수 있는 인기 식당입니다.",
+          "source_url": "https://www.motu-ooyama.com/foreign/korean",
+          "role": "맛집",
+          "start": "18:00",
+          "end": "20:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 30,
+      "spent_jpy": 4600,
+      "unverified": []
+    },
+    {
+      "day": 2,
+      "title": "둘째 날: 텐진 스시, 지하상가 쇼핑, 해산물 가정식 저녁",
+      "stops": [
+        {
+          "name": "효탄스시",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 4000,
+          "opening_hours": "11:30-21:30",
+          "closed_days": "부정기휴무",
+          "reservation_needed": false,
+          "reason": "신선한 스시를 합리적인 가격에 맛볼 수 있는 텐진 맛집입니다.",
+          "source_url": "https://trip.wageurwageul.com/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%A7%9B%EC%A7%91-%ED%95%9C%EB%88%88%EC%97%90-%EB%B3%B4%EB%8A%94-%EC%A7%80%EC%97%AD%EB%B3%84-%EC%9D%8C%EC%8B%9D%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "텐진 지하상가",
+          "lat": 33.5900773,
+          "lng": 130.3994748,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "연중무휴(1월 일부 휴무 제외)",
+          "reservation_needed": false,
+          "reason": "유럽풍 분위기 속에서 다채로운 쇼핑을 즐길 수 있는 지하상가입니다.",
+          "source_url": "https://japanactivity.com/tenjin-shopping-and-underground-mall-guide",
+          "role": "쇼핑",
+          "start": "14:00",
+          "end": "17:00",
+          "in_candidates": true
+        },
+        {
+          "name": "우오츄",
+          "lat": 33.5853624,
+          "lng": 130.3976949,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-21:30",
+          "closed_days": "수요일",
+          "reservation_needed": false,
+          "reason": "신선한 해산물 덮밥과 일본 가정식을 즐길 수 있는 텐진 맛집입니다.",
+          "source_url": "https://m.blog.naver.com/lovesky603/224172559032",
+          "role": "맛집",
+          "start": "18:30",
+          "end": "20:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 12,
+      "spent_jpy": 7000,
+      "unverified": []
+    },
+    {
+      "day": 3,
+      "title": "마지막 날: 텐진에서 즐기는 여유로운 라멘 아점",
+      "stops": [
+        {
+          "name": "신신라멘 텐진본점",
+          "lat": 33.5927624,
+          "lng": 130.3968928,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-03:00",
+          "closed_days": "수요일",
+          "reservation_needed": false,
+          "reason": "깔끔하고 담백한 육수가 일품인 인기 라멘 전문점입니다.",
+          "source_url": "https://pingclab.com/place/shinshin-ramen-tenjin.html",
+          "role": "맛집",
+          "start": "10:30",
+          "end": "11:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 1000,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "오호리 공원"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "장소 중복",
+          "detail": "캐널시티 하카타 와 캐널시티 하카타"
+        }
+      ],
+      "candidates_found": 6,
+      "candidates_valid": 5
+    },
+    {
+      "issues": [
+        {
+          "day": 3,
+          "kind": "휴무일",
+          "detail": "신신라멘 텐진본점: 수요일 휴무"
+        },
+        {
+          "day": 3,
+          "kind": "영업시간 밖",
+          "detail": "신신라멘 텐진본점: 10:30~11:30 / 영업 11:00-03:00"
+        }
+      ],
+      "candidates_found": 7,
+      "candidates_valid": 7
+    }
+  ],
+  "tokens": 80205,
+  "searches": 6,
+  "coord_lookups": 12,
+  "error": "",
+  "total_seconds": 90.5
+}

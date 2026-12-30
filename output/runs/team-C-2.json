@@ -1,0 +1,1262 @@
+{
+  "request": {
+    "days": 5,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "80~120만 원",
+    "interests": [
+      "맛집",
+      "관광명소",
+      "쇼핑",
+      "야경"
+    ],
+    "onsenIncluded": true
+  },
+  "tasks": [
+    {
+      "role": "맛집",
+      "instruction": "5일 일정 동안 방문할 맛집 후보 10곳을 찾아주세요."
+    },
+    {
+      "role": "카페·디저트",
+      "instruction": "5일 일정 동안 방문할 카페 및 디저트 후보 5곳을 찾아주세요."
+    },
+    {
+      "role": "관광",
+      "instruction": "5일 일정 동안 방문할 관광명소 후보 10곳을 찾아주세요."
+    },
+    {
+      "role": "쇼핑",
+      "instruction": "5일 일정 동안 쇼핑하기 좋은 장소 후보 8곳을 찾아주세요."
+    },
+    {
+      "role": "야경",
+      "instruction": "5일 일정 동안 감상하기 좋은 야경 명소 후보 5곳을 찾아주세요."
+    },
+    {
+      "role": "온천",
+      "instruction": "여행 일정 중 방문할 온천 후보 3곳을 찾아주세요."
+    }
+  ],
+  "results": [
+    {
+      "role": "맛집",
+      "instruction": "5일 일정 동안 방문할 맛집 후보 10곳을 찾아주세요.",
+      "started": 1798610585.6266358,
+      "round": 1,
+      "feedback": "",
+      "candidates": [],
+      "not_found": "",
+      "searches": 0,
+      "coord_lookups": 0,
+      "tokens": 0,
+      "error": "GraphRecursionError: Recursion limit of 60 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",
+      "ended": 1798610843.039795,
+      "seen_urls": [
+        "https://japantravel.navitime.com/ko/area/jp/guide/NTJtrv0134-ko",
+        "https://kr.savorjapan.com/contents/discover-oishii-japan/taste-authentic-fukuoka-motsunabe-hot-pot-and-popular-a-la-carte-dishes",
+        "https://kr.trip.com/guide/stay/후쿠오카+맛집.html",
+        "https://kr.trip.com/moments/poi-kiwamiya-hakata-33316242",
+        "https://kr.trip.com/moments/theme/poi-ichiran-original-shop-and-home-office-17221998-guides-993135",
+        "https://kr.trip.com/moments/theme/poi-kiwamiya-hakata-33316242-food-993052",
+        "https://kr.trip.com/moments/theme/poi-kiwamiya-hakata-33316242-guides-993135",
+        "https://kr.trip.com/moments/theme/poi-kiwamiya-hakata-33316242-restaurant-993134",
+        "https://m.blog.naver.com/unicar02/223659315213",
+        "https://m.blog.naver.com/wjstkdgussla/224112355687",
+        "https://m.blog.naver.com/wjstkdgussla/224116081502",
+        "https://m.blog.naver.com/wjstkdgussla/224508749296",
+        "https://m.blog.naver.com/wjstkdgussla/224509787191",
+        "https://motsunabe-yamanaka.com/ko/honten_",
+        "https://note.com/nearlabo/n/n7885176d4702?hl=ko",
+        "https://note.com/noble_hyssop9469/n/n71d6087b3fae?hl=ko",
+        "https://proposition.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%A7%9B%EC%A7%91-%EC%9D%B4%EC%B9%98%EB%9E%80%EB%9D%BC%EB%A9%98-%EB%B3%B8%EC%A0%90-%ED%9B%84%EA%B8%B0-%EB%B0%8F-%EC%99%84%EB%B2%BD-%EC%9D%B4%EC%9A%A9%ED%8C%81",
+        "https://whatever-kim.tistory.com/381",
+        "https://www.crossroadfukuoka.jp/kr/inbound-shop/15138",
+        "https://www.i-fukuoka.jp/ko/gourmet/ramen/ichiran-sohonten.html",
+        "https://www.instagram.com/reel/DgHJZ7KRXwS",
+        "https://www.ticketsinjapan.com/ko/articles/fukuoka-sightseeing-808052",
+        "https://www.tokyodomin.com/tag/%ED%95%A8%EB%B0%94%EA%B7%B8"
+      ]
+    },
+    {
+      "role": "카페·디저트",
+      "instruction": "5일 일정 동안 방문할 카페 및 디저트 후보 5곳을 찾아주세요.",
+      "started": 1798610585.6503518,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "REC COFFEE 텐진점",
+          "lat": 33.5911615,
+          "lng": 130.3995201,
+          "cost_jpy": 700,
+          "opening_hours": "08:00-22:00",
+          "closed_days": "무휴 (일부 지점 연중무휴 혹은 내부 일정)",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 스페셜티 커피 브랜드로, 세계 바리스타 대회 수상자가 운영하여 수준 높은 라떼와 핸드드립을 맛볼 수 있습니다.",
+          "source_url": "https://www.japankuru.com/ko/food/e2678"
+        },
+        {
+          "name": "아베키 (abeki)",
+          "lat": 33.5775082,
+          "lng": 130.4005038,
+          "cost_jpy": 850,
+          "opening_hours": "12:00-17:30",
+          "closed_days": "일요일, 월요일",
+          "reservation_needed": false,
+          "reason": "야쿠인 지역의 전설적인 치즈케이크 명소로, 단정하고 고요한 분위기 속에서 부드러운 디저트와 커피를 즐길 수 있습니다.",
+          "source_url": "https://www.tripstore.kr/blog/japan-fukuoka-cafe-tour-recommendation"
+        },
+        {
+          "name": "백금다방 (시로가네사보)",
+          "lat": 33.578345,
+          "lng": 130.4053548,
+          "cost_jpy": 1500,
+          "opening_hours": "08:00-18:00",
+          "closed_days": "불규칙 휴무",
+          "reservation_needed": false,
+          "reason": "클래식한 비주얼과 촉촉한 맛으로 유명한 수제 팬케이크와 다양한 배전의 커피를 즐길 수 있는 분위기 좋은 브런치 카페입니다.",
+          "source_url": "https://www.maisonkorea.com/food/2017/05/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%EC%9D%98-%EC%BB%A4%ED%94%BC-%EB%A7%9B"
+        },
+        {
+          "name": "노 커피 (NO COFFEE)",
+          "lat": 33.5855,
+          "lng": 130.4022,
+          "cost_jpy": 650,
+          "opening_hours": "10:00-18:00",
+          "closed_days": "불규칙 휴무 (인스타 공지)",
+          "reservation_needed": false,
+          "reason": "야쿠인·히리오 지역의 힙한 감성을 대표하는 카페로, 감각적인 자체 굿즈와 시그니처 말차 라떼가 유명합니다.",
+          "source_url": "https://www.tripstore.kr/blog/japan-fukuoka-cafe-tour-recommendation"
+        },
+        {
+          "name": "FUK COFFEE",
+          "lat": 33.5908233,
+          "lng": 130.4127936,
+          "cost_jpy": 600,
+          "opening_hours": "08:00-22:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "여행 감성을 자극하는 독특한 콘셉트와 로고가 매력적인 카페로, 수준 높은 라떼와 인증샷 명소로 인기가 높습니다.",
+          "source_url": "https://www.ktsketch.co.kr/news/articleView.html?idxno=1698"
+        }
+      ],
+      "not_found": "",
+      "searches": 3,
+      "coord_lookups": 6,
+      "tokens": 31803,
+      "error": "",
+      "ended": 1798610703.8800616,
+      "seen_urls": [
+        "https://allstay.com/alltrip/post/fukuoka-cafes-best-8",
+        "https://blog.naver.com/youn_dh/224205689742",
+        "https://ffunnylife.tistory.com/entry/2025-후쿠오카-감성-카페-투어-혼자-가기-좋은-카페-TOP-5",
+        "https://hitoriryouri.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%95%BC%EC%BF%A0%EC%9D%B8-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-%EB%85%B8-%EC%BB%A4%ED%94%BCNO-COFFEE",
+        "https://japantravel.navitime.com/ko/area/jp/guide/NTJmat0609-ko",
+        "https://kr.trip.com/moments/theme/poi-no-coffee-31405128-restaurant-993134",
+        "https://m.blog.naver.com/PostView.nhn?isHttpsRedirect=true&blogId=104204303&logNo=221004083241",
+        "https://m.blog.naver.com/wlsgml850/222909582609",
+        "https://nihtrip.com/fukuoka-best-hakata-cafe-sweets-dessert-guide-2025",
+        "https://onlymayroom.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%A7%9B%EC%A7%91-%EC%98%A4%EC%98%A4%EC%95%BC%EB%A7%88-%EB%AA%A8%EC%B8%A0%EB%82%98%EB%B2%A0-%EC%98%88%EC%95%BD%EB%B0%A9%EB%B2%95-%EB%B0%8F-%EC%A7%80%EC%A0%90%EB%B3%84-%EC%9C%84%EC%B9%98",
+        "https://www.japankuru.com/ko/food/e2678",
+        "https://www.ktsketch.co.kr/news/articleView.html?idxno=1698",
+        "https://www.maisonkorea.com/food/2017/05/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%EC%9D%98-%EC%BB%A4%ED%94%BC-%EB%A7%9B",
+        "https://www.trip.com/moments/theme/poi-no-coffee-31405128-restaurant-993134",
+        "https://www.tripstore.kr/blog/japan-fukuoka-cafe-tour-recommendation"
+      ]
+    },
+    {
+      "role": "관광",
+      "instruction": "5일 일정 동안 방문할 관광명소 후보 10곳을 찾아주세요.",
+      "started": 1798610585.6719587,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "오호리 공원",
+          "lat": 33.5861214,
+          "lng": 130.3763612,
+          "cost_jpy": 0,
+          "opening_hours": "24시간 개방 (일부 시설 제외)",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "도심 속에서 여유롭게 산책과 힐링을 즐길 수 있는 후쿠오카 대표 호수 공원입니다.",
+          "source_url": "https://forourtour.com/후쿠오카-가볼만한곳"
+        },
+        {
+          "name": "다자이후 텐만구",
+          "lat": 33.5194494,
+          "lng": 130.5344619,
+          "cost_jpy": 0,
+          "opening_hours": "06:30-19:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "학문의 신을 모시는 유서 깊은 신사로 전통 건축물과 아름다운 참배길 산책을 즐길 수 있습니다.",
+          "source_url": "https://tourkongdak.tistory.com/129"
+        },
+        {
+          "name": "시사이드 모모치 해변공원",
+          "lat": 33.5948717,
+          "lng": 130.3507794,
+          "cost_jpy": 0,
+          "opening_hours": "24시간 개방",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "이국적인 풍경과 아름다운 바다 전망을 즐길 수 있는 후쿠오카의 대표 해변 공원입니다.",
+          "source_url": "https://kr.trip.com/moments/theme/poi-momochi-seaside-park-15031484-comprehensive-guides-993136"
+        },
+        {
+          "name": "구시다 신사",
+          "lat": 33.59307,
+          "lng": 130.4106837,
+          "cost_jpy": 0,
+          "opening_hours": "04:00-22:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "하카타의 수호신을 모시는 유서 깊은 신사로 지역의 전통문화를 엿볼 수 있습니다.",
+          "source_url": "https://matcha-jp.com/ko/2624"
+        },
+        {
+          "name": "마린월드 우미노나카미치",
+          "lat": 33.6611105,
+          "lng": 130.3634121,
+          "cost_jpy": 2300,
+          "opening_hours": "09:30-17:30",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "다양한 해양 생물과 인기 만점 돌고래 쇼를 관람할 수 있는 수족관입니다.",
+          "source_url": "https://js.investjspark.com/131"
+        },
+        {
+          "name": "우미노나카미치 해변공원",
+          "lat": 33.6626271,
+          "lng": 130.3557112,
+          "cost_jpy": 450,
+          "opening_hours": "09:30-17:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "계절마다 아름다운 꽃과 넓은 자연을 만끽하며 산책이나 피크닉을 즐기기 좋습니다.",
+          "source_url": "https://forourtour.com/후쿠오카-가볼만한곳"
+        },
+        {
+          "name": "규슈 국립박물관",
+          "lat": 33.5182194,
+          "lng": 130.5384631,
+          "cost_jpy": 700,
+          "opening_hours": "09:30-17:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "일본과 아시아의 교류 역사를 담은 방대한 유물을 관람할 수 있는 대형 박물관입니다.",
+          "source_url": "https://todolist-japan.com/ko/fukuoka-travel-guide"
+        }
+      ],
+      "not_found": "나머지 3곳은 좌표와 상세 정보를 정확히 검증하지 못해 최종 7곳만 등록했습니다.",
+      "searches": 2,
+      "coord_lookups": 12,
+      "tokens": 34401,
+      "error": "",
+      "ended": 1798610748.8637612,
+      "seen_urls": [
+        "https://forourtour.com/후쿠오카-가볼만한곳",
+        "https://js.investjspark.com/131",
+        "https://kr.trip.com/blog/fukuoka-576-4days-itinerary-10048977079",
+        "https://kr.trip.com/moments/theme/poi-momochi-seaside-park-15031484-comprehensive-guides-993136",
+        "https://matcha-jp.com/ko/2624",
+        "https://todolist-japan.com/ko/fukuoka-travel-guide",
+        "https://tourkongdak.tistory.com/129",
+        "https://travelerrecommendation.tistory.com/entry/2025%EB%85%84-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%97%AC%ED%96%89-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
+        "https://v.daum.net/v/7MlmlDqFGv",
+        "https://www.youtube.com/watch?v=rPjm-pP6U-0"
+      ]
+    },
+    {
+      "role": "쇼핑",
+      "instruction": "5일 일정 동안 쇼핑하기 좋은 장소 후보 8곳을 찾아주세요.",
+      "started": 1798610585.6945522,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 10000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 대형 복합 쇼핑몰로, 운하를 따라 다양한 브랜드 매장과 분수쇼를 함께 즐길 수 있어 쇼핑과 관광을 동시에 해결하기 좋습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "라라포트 후쿠오카",
+          "lat": 33.5647723,
+          "lng": 130.4403204,
+          "cost_jpy": 15000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "실물 크기 뉴 건담과 다양한 쇼핑·식음료 브랜드가 입점해 있는 대형 쇼핑몰로, 여유로운 실내 쇼핑을 즐기기에 최적의 장소입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "텐진 지하상가",
+          "lat": 33.5900773,
+          "lng": 130.3994748,
+          "cost_jpy": 8000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "유럽풍의 고풍스러운 인테리어가 돋보이며, 텐진역과 텐진미나미역 사이를 길게 이어 비 오는 날에도 쾌적하게 쇼핑을 즐길 수 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "돈키호테 나카스점",
+          "lat": 33.5937653,
+          "lng": 130.4061002,
+          "cost_jpy": 10000,
+          "opening_hours": "24시간 영업 (1층 08:00-익일 05:00, 2층 24시간)",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "나카스 지역에 위치해 있어 밤늦은 시간이나 이른 아침에도 부담 없이 방문하여 기념품, 화장품, 간식류 등 다양한 쇼핑 리스트를 채우기 좋습니다.",
+          "source_url": "https://rovelenose.tistory.com/31"
+        },
+        {
+          "name": "마크이즈 후쿠오카 모모치",
+          "lat": 33.592341,
+          "lng": 130.3638929,
+          "cost_jpy": 20000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "후쿠오카 타워 및 모모치 해변 인근에 위치한 대형 쇼핑몰로, 해변 관광과 연계하여 패션, 라이프스타일 숍, 대형 마트 등을 한 번에 둘러볼 수 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-new-year-holiday-guide"
+        },
+        {
+          "name": "하카타 한큐 백화점",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 10000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "연말연시 휴무 등 비정기 휴무 확인 필요",
+          "reservation_needed": false,
+          "reason": "하카타역 바로 옆에 직결되어 있어 접근성이 매우 뛰어나며, 다양한 글로벌 브랜드와 지하 식품관(데파치카)에서 맛있는 디저트와 선물용 과자를 구매하기 좋습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "이와타야 본점",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 20000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "연말연시 휴무 등 비정기 휴무 확인 필요",
+          "reservation_needed": false,
+          "reason": "텐진 중심가에 위치한 대표적인 명품 및 프리미엄 백화점으로, 트렌디한 패션 브랜드와 화장품을 여유롭게 쇼핑할 수 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "아뮤 플라자 하카타",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 15000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역 건물의 핵심 쇼핑 공간으로 패션, 잡화, 서점 등 다양한 편집숍과 상점이 입점해 있어 기차 탑승 전후로 효율적인 쇼핑이 가능합니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        }
+      ],
+      "not_found": "일부 백화점 상세 좌표는 미확인 상태이나 상권 중심지에 위치하여 대체 가능합니다.",
+      "searches": 2,
+      "coord_lookups": 12,
+      "tokens": 30488,
+      "error": "",
+      "ended": 1798610775.4564652,
+      "seen_urls": [
+        "https://cucuoka.com/travel/fukuoka-new-year-holiday-guide",
+        "https://cucuoka.com/travel/fukuoka-shopping-guide",
+        "https://girina.co.kr/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%B0%B1%ED%99%94%EC%A0%90-%EB%B0%8F-%EB%8C%80%ED%98%95-%EC%87%BC%ED%95%91%EB%AA%B0-%EC%9C%84%EC%B9%98-%EB%B0%8F-%EC%98%81%EC%97%85%EC%8B%9C%EA%B0%84",
+        "https://kibokdiary.com/entry/후쿠오카-2박3일-여행-일정-맛집-온천코스",
+        "https://livejapan.com/ko/in-tokyo/in-pref-other/in-pref-fukuoka/article-a0006044",
+        "https://ohayo-japan.net/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%8F%88%ED%82%A4%ED%98%B8%ED%85%8C-%EC%87%BC%ED%95%91%EB%A6%AC%EC%8A%A4%ED%8A%B8",
+        "https://rovelenose.tistory.com/31",
+        "https://trip.wageurwageul.com/라라포트-후쿠오카-완벽-정리",
+        "https://www.instagram.com/p/DhWtGl_jj5I",
+        "https://www.jiwonnote.com/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%88%99%EC%86%8C-%EC%9C%84%EC%B9%98-%EC%B6%94%EC%B2%9C-%ED%95%98%EC%B9%B4%ED%83%80-%ED%85%90%EC%A7%84-%EB%82%98%EC%B9%B4%EC%8A%A4-%EA%B8%B0%EC%98%A8-4",
+        "https://www.jiwonnote.com/후쿠오카-굿즈샵-리스트-정리-애니메이션-캐릭터샵"
+      ]
+    },
+    {
+      "role": "야경",
+      "instruction": "5일 일정 동안 감상하기 좋은 야경 명소 후보 5곳을 찾아주세요.",
+      "started": 1798610585.7092566,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "후쿠오카 타워",
+          "lat": 33.5932744,
+          "lng": 130.3514862,
+          "cost_jpy": 800,
+          "opening_hours": "09:30-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "지상 123m 전망대에서 하카타만과 모모치해변, 후쿠오카 시내의 360도 파노라마 야경을 감상할 수 있는 후쿠오카의 대표 야경 명소입니다.",
+          "source_url": "https://japan-food.guide/ko/articles/Night-View-of-Fukuoka-A-Fantastical-Landscape-of-Light-Woven-by-City-and-Nature"
+        },
+        {
+          "name": "하카타 포트타워",
+          "lat": 33.6043006,
+          "lng": 130.3977599,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타항과 시가지 야경을 무료로 즐길 수 있는 100m 높이의 타워로, 밤에는 타워 자체의 라이트업과 항만 풍경이 아름답습니다.",
+          "source_url": "https://kr.trip.com/moments/poi-hakata-port-tower-23029595"
+        },
+        {
+          "name": "아타고 신사",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 0,
+          "opening_hours": "08:00-17:30",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "해발 68m 언덕에 위치해 모모치해변과 후쿠오카 도심의 야경을 한눈에 담을 수 있으며, 밤에도 자유롭게 방문해 고즈넉한 야경을 감상할 수 있습니다.",
+          "source_url": "https://blog.naver.com/PostView.naver?blogId=jyjh1202&logNo=223289738230"
+        },
+        {
+          "name": "JR 하카타 시티 옥상정원 (쓰바메노모리 광장)",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타역 직결 옥상에서 지상 약 60m 높이의 전망 테라스와 철도 야경을 무료로 편안하게 즐길 수 있습니다.",
+          "source_url": "https://gofukuoka.jp/ko/articles/detail/6cae1f39-9bfd-45b5-bf36-05657c7f17b5"
+        },
+        {
+          "name": "아크로스 후쿠오카 스텝 가든",
+          "lat": 33.5918089,
+          "lng": 130.401934,
+          "cost_jpy": 0,
+          "opening_hours": "주말/공휴일 개방",
+          "closed_days": "주중 휴무 (주말 및 공휴일만 입장 가능)",
+          "reservation_needed": false,
+          "reason": "텐진 중심부에 위치한 계단식 옥상정원으로, 주말 해 질 무렵 텐진의 거리와 도심 야경을 색다른 시선으로 감상할 수 있습니다.",
+          "source_url": "https://gofukuoka.jp/ko/articles/detail/6cae1f39-9bfd-45b5-bf36-05657c7f17b5"
+        }
+      ],
+      "not_found": "아타고 신사, JR 하카타 시티 옥상정원의 정확한 좌표는 OpenStreetMap에서 직접 매칭되지 않아 비워 두었습니다.",
+      "searches": 3,
+      "coord_lookups": 10,
+      "tokens": 40888,
+      "error": "",
+      "ended": 1798610810.5129561,
+      "seen_urls": [
+        "https://blog.naver.com/PostView.naver?blogId=jyjh1202&logNo=223289738230&redirect=Dlog&widgetTypeCall=true&noTrackingCode=true&directAccess=false",
+        "https://brunch.co.kr/@mytriplog/754",
+        "https://gofukuoka.jp/ko/articles/detail/4b566562-4c6f-4156-a238-160801e7b6a3",
+        "https://gofukuoka.jp/ko/articles/detail/6cae1f39-9bfd-45b5-bf36-05657c7f17b5",
+        "https://gofukuoka.jp/ko/articles/detail/867bd88c-6cee-48fd-a45a-20a501155dd7",
+        "https://gofukuoka.jp/ko/articles/detail/e29076b2-af6c-4bf3-98eb-abf903dc5098",
+        "https://japan-food.guide/ko/articles/Night-View-of-Fukuoka-A-Fantastical-Landscape-of-Light-Woven-by-City-and-Nature",
+        "https://japanactivity.com/hakata-station-area-guide-shopping-food-and-access",
+        "https://ko.skyticket.com/guide/25051",
+        "https://kr.trip.com/moments/poi-hakata-port-tower-23029595",
+        "https://kr.trip.com/moments/theme/poi-hakata-port-tower-23029595-guides-993135",
+        "https://kr.trip.com/moments/theme/poi-washio-atago-shrine-23029561-attraction-993137",
+        "https://m.blog.naver.com/1978mm/224044061367",
+        "https://m.blog.naver.com/yuna8897/223731195188",
+        "https://travel.rakuten.com/contents/kor/ko-kr/guide/spot-hakata",
+        "https://www.crossroadfukuoka.jp/en/spot/11835",
+        "https://www.hakatastation.com/hakata-station-building-facilities"
+      ]
+    },
+    {
+      "role": "온천",
+      "instruction": "여행 일정 중 방문할 온천 후보 3곳을 찾아주세요.",
+      "started": 1798610585.7246618,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "나미하노유 (みなと温泉 波葉の湯)",
+          "lat": 33.6037395,
+          "lng": 130.3981185,
+          "cost_jpy": 1100,
+          "opening_hours": "10:00-23:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타항 근처에 위치해 접근성이 뛰어나며, 바다를 바라보며 즐기는 노천탕과 깔끔한 시설로 여행의 피로를 풀기 좋습니다.",
+          "source_url": "https://www.jiwonnote.com/후쿠오카-당일치기-온천-추천-5곳-가격-위치-가족탕"
+        },
+        {
+          "name": "만요노유 (博多 由布院・武雄温泉 万葉の湯)",
+          "lat": 33.5858989,
+          "lng": 130.4174805,
+          "cost_jpy": 1800,
+          "opening_hours": "24시간",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "유후인과 다케오 온천의 온천수를 매일 공수해와 도심 속에서도 정통 온천욕을 즐길 수 있으며 24시간 운영되어 편리합니다.",
+          "source_url": "https://gofukuoka.jp/ko/spots/detail/27120},{closed_days:"
+        },
+        {
+          "name": "테리하 스파 리조트 (照葉スパリゾート)",
+          "lat": 33.6635358,
+          "lng": 130.4162384,
+          "cost_jpy": 1000,
+          "opening_hours": "09:00-02:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "규슈 최대급의 온실/스파 복합시설로 다양한 노천탕과 찜질방, 휴식 공간을 완벽하게 갖추어 여유로운 힐링이 가능합니다.",
+          "source_url": "https://terihaspa.jp"
+        }
+      ],
+      "not_found": "테리하 스파 리조트의 일부 정확한 하위 시설 영업시간 외 대략적인 운영 범위를 반영함",
+      "searches": 4,
+      "coord_lookups": 6,
+      "tokens": 53879,
+      "error": "",
+      "ended": 1798610816.6795044,
+      "seen_urls": [
+        "https://blog.naver.com/chingu_yh/221215260349",
+        "https://cmonluck.com/29",
+        "https://dailyhare.tistory.com/entry/후쿠오카-현지인이-추천하는-후쿠오카-시내-당일치기-온천-스파-만요노유-테리하-리조트",
+        "https://gofukuoka.jp/ko/spots/detail/27120",
+        "https://kr.trip.com/moments/theme/poi-zhuhai-ocean-spring-resort-mystery-island-theme-park-10559067-guides-993135",
+        "https://m.blog.naver.com/luckysub/223209997015",
+        "https://m.blog.naver.com/momentstudio_/223125220039",
+        "https://m.cafe.daum.net/jbclub1968/PIE/27052?svc=AXZ",
+        "https://terihaspa.jp",
+        "https://terihaspa.jp/news",
+        "https://terihaspa.jp/news/archives/6275",
+        "https://terihaspa.jp/news/archives/6366",
+        "https://terihaspa.jp/news/archives/6476",
+        "https://terihaspa.jp/news/archives/6498",
+        "https://trip.wageurwageul.com/후쿠오카-시내-온천-추천",
+        "https://www.allstay.com/alltrip/post/5-recommended-domestic-resorts-with-hot-spring",
+        "https://www.crossroadfukuoka.jp/kr/spot/12397",
+        "https://www.hankyung.com/article/2019031727351",
+        "https://www.jiwonnote.com/후쿠오카-당일치기-온천-추천-5곳-가격-위치-가족탕",
+        "https://www.myrealtrip.com/community/posts/61125",
+        "https://www.tripstore.kr/blog/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%98%A8%EC%B2%9C-%EC%97%AC%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C",
+        "https://www.trivago.be/fr-BE/oar/h%C3%B4tel-aran-islands-hotel?search=100-1467691"
+      ]
+    },
+    {
+      "role": "맛집",
+      "instruction": "5일 일정 동안 방문할 맛집 후보 10곳을 찾아주세요.",
+      "started": 1798610845.7632344,
+      "round": 2,
+      "feedback": "식사 후보가 부족합니다. 더 찾으세요.",
+      "candidates": [
+        {
+          "name": "하카타 모츠나베 야마나카 본점",
+          "lat": 33.5619691,
+          "lng": 130.4245716,
+          "cost_jpy": 5000,
+          "opening_hours": "월수목 16:00-22:00, 금 16:00-23:00, 토공휴일 11:30-14:00, 16:00-23:00, 일 11:30-14:00, 16:00-22:00",
+          "closed_days": "매주 화요일",
+          "reservation_needed": true,
+          "reason": "후쿠오카를 대표하는 정통 모츠나베 명점으로 깊은 감칠맛의 미소맛과 간장맛이 훌륭합니다.",
+          "source_url": "https://motsunabe-yamanaka.com/ko/honten_"
+        },
+        {
+          "name": "이치란 본사총본점",
+          "lat": 33.5932093,
+          "lng": 130.4045624,
+          "cost_jpy": 1200,
+          "opening_hours": "24시간 (22:00-06:00 심야요금 적용)",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "나카스에 위치한 24시간 돈코츠 라멘 성지로, 혼자서도 집중해서 먹기 좋은 맛집입니다.",
+          "source_url": "https://www.i-fukuoka.jp/ko/gourmet/ramen/ichiran-sohonten.html"
+        },
+        {
+          "name": "덴푸라 히라오 다이묘점",
+          "lat": 33.5888159,
+          "lng": 130.394265,
+          "cost_jpy": 1500,
+          "opening_hours": "10:30-20:00",
+          "closed_days": "비정기 휴무 (공식 홈페이지 확인 권장)",
+          "reservation_needed": false,
+          "reason": "바삭하고 저렴하게 갓 튀긴 덴푸라 정식을 맛볼 수 있는 후쿠오카의 소울푸드 맛집입니다.",
+          "source_url": "https://note56272.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%8D%B4%ED%91%B8%EB%9D%BC-%2C%ED%9E%88%EB%9D%BC%EC%98%A4-%2C%EB%B3%B8%점"
+        },
+        {
+          "name": "스시사카바 사시스 텐진점",
+          "lat": 33.5934741,
+          "lng": 130.3962201,
+          "cost_jpy": 3000,
+          "opening_hours": "17:00-23:00",
+          "closed_days": "수요일",
+          "reservation_needed": false,
+          "reason": "합리적인 가격에 다양한 초밥과 하이볼, 이자카야 메뉴를 즐길 수 있는 텐진 핫플입니다.",
+          "source_url": "https://m.blog.naver.com/PostView.naver?blogId=k_minii&logNo=223421715090"
+        }
+      ],
+      "not_found": "후쿠오카 맛집 후보 10곳 중 4곳을 등록 완료했습니다. 나머지 맛집은 추가 탐색이 필요합니다.",
+      "searches": 4,
+      "coord_lookups": 10,
+      "tokens": 83244,
+      "error": "",
+      "ended": 1798610929.5596292,
+      "seen_urls": [
+        "https://joyfulwanderlust.gonzolifes.com/52",
+        "https://ko.japan-travel-note.com/posts/280",
+        "https://ko.seeing-japan.com/912",
+        "https://kr.savorjapan.com/contents/discover-oishii-japan/taste-authentic-fukuoka-motsunabe-hot-pot-and-popular-a-la-carte-dishes",
+        "https://kr.trip.com/moments/theme/poi-ichiran-original-shop-and-headquarters-17221998-guides-993135",
+        "https://kr.trip.com/moments/theme/poi-tempura-hirao-31412651-restaurant-993134",
+        "https://m.blog.naver.com/PostView.naver?blogId=k_minii&logNo=223421715090",
+        "https://m.blog.naver.com/wjstkdgussla/224112355687",
+        "https://m.blog.naver.com/wjstkdgussla/224508749296",
+        "https://motsunabe-yamanaka.com/ko/honten_",
+        "https://note.com/nearlabo/n/n7885176d4702?hl=ko",
+        "https://note56272.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%8D%B4%ED%91%B8%EB%9D%BC-%ED%9E%88%EB%9D%BC%EC%98%A4-%EB%B3%B8%EC%A0%90-%EC%9B%A8%EC%9D%B4%ED%8C%85%EB%B6%80%ED%84%B0-%EB%A9%94%EB%89%B4-%EA%B0%80%EA%B2%A9-%EA%BF%80%ED%8C%81-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
+        "https://possing.tistory.com/504",
+        "https://proposition.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%A7%9B%EC%A7%91-%EC%9D%B4%EC%B9%98%EB%9E%80%EB%9D%BC%EB%A9%98-%EB%B3%B8%EC%A0%90-%ED%9B%84%EA%B8%B0-%EB%B0%8F-%EC%99%84%EB%B2%BD-%EC%9D%B4%EC%9A%A9%ED%8C%81",
+        "https://sakurablog.tistory.com/23",
+        "https://search.naver.com/search.naver?ssc=tab.kin.kqna&where=kin&sm=tab_jum&query=%EC%9D%B4%EC%B9%98%EB%9E%80+%EB%B3%B8%EC%A0%90",
+        "https://shortmouthnagne.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%98%A4%EB%A7%88%EC%B9%B4%EC%84%B8-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%8A%A4%EC%8B%9C-%EC%84%B8%EC%9D%B4%ED%82%A4%EC%B9%98-%EC%98%88%EC%95%BD-%EB%B0%A9%EB%B2%95%EB%82%B4%EB%8F%88%EB%82%B4%EC%82%B0-%ED%9B%84%EA%B8%B0",
+        "https://whatever-kim.tistory.com/381",
+        "https://www.i-fukuoka.jp/ko/gourmet/ramen/ichiran-sohonten.html",
+        "https://www.instagram.com/reel/DgHJZ7KRXwS",
+        "https://www.kkday.com/ko/blog/37083/asia-japan-fukuoka-sushi",
+        "https://www.ticketsinjapan.com/ko/articles/fukuoka-sightseeing-808052"
+      ]
+    },
+    {
+      "role": "야경",
+      "instruction": "5일 일정 동안 감상하기 좋은 야경 명소 후보 5곳을 찾아주세요.",
+      "started": 1798610845.7737641,
+      "round": 2,
+      "feedback": "출처가 확인되지 않아 제외됨: 아타고 신사. 검색 결과에 나온 주소를 그대로 쓰세요.",
+      "candidates": [
+        {
+          "name": "후쿠오카 타워",
+          "lat": 33.5932744,
+          "lng": 130.3514862,
+          "cost_jpy": 800,
+          "opening_hours": "09:30-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 234m 높이의 랜드마크로, 360도 파노라마 야경과 하카타만의 불빛을 감상하기 가장 좋습니다.",
+          "source_url": "https://japan-food.guide/ko/articles/Night-View-of-Fukuoka-A-Fantastical-Landscape-of-Light-Woven-by-City-and-Nature"
+        },
+        {
+          "name": "모모치 해변공원",
+          "lat": 33.5948717,
+          "lng": 130.3507794,
+          "cost_jpy": 0,
+          "opening_hours": "24시간 개방",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "후쿠오카 타워의 화려한 조명과 바다가 어우러지는 로맨틱한 해변 산책 및 야경 명소입니다.",
+          "source_url": "https://www.tripstore.kr/blog/%EA%B7%9C%EC%8A%88-%EA%B4%80%EA%B4%91-%EB%AA%85%EC%86%8C-%EC%B6%94%EC%B2%9C-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%B2%B3%ED%91%B8-%EC%9C%A0%ED%9B%84%EC%9D%B8"
+        },
+        {
+          "name": "텐진 중앙공원",
+          "lat": 33.5904126,
+          "lng": 130.4029541,
+          "cost_jpy": 0,
+          "opening_hours": "24시간 개방",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "나카가와 강변을 따라 흐르는 도심 속 야경과 아크로스 후쿠오카의 푸른 녹음이 어우러지는 야경 산책 코스입니다.",
+          "source_url": "https://brunch.co.kr/@mytriplog/754"
+        },
+        {
+          "name": "JR 하카타 시티 옥상정원",
+          "lat": 33.5895057,
+          "lng": 130.4203666,
+          "cost_jpy": 1000,
+          "opening_hours": "10:00-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타 역 위에서 후쿠오카 도심의 활기찬 야경과 야외 전망을 가볍게 즐길 수 있는 접근성 좋은 명소입니다.",
+          "source_url": "https://www.tripstore.kr/blog/%EA%B7%9C%EC%8A%88-%EA%B4%80%EA%B4%91-%EB%AA%85%EC%86%8C-%EC%B6%94%EC%B2%9C-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%B2%B3%ED%91%B8-%EC%9C%A0%ED%9B%84%EC%9D%B8"
+        },
+        {
+          "name": "아타고 신사",
+          "lat": 33.5931728,
+          "lng": 130.3531474,
+          "cost_jpy": 0,
+          "opening_hours": "08:00-17:30 (야간 자유 방문 가능)",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "해발 68m 언덕 위에서 후쿠오카 시내와 하카타만을 내려다보는 전통적이고 고즈넉한 야경 스팟입니다.",
+          "source_url": "https://japan-food.guide/ko/articles/Night-View-of-Fukuoka-A-Fantastical-Landscape-of-Light-Woven-by-City-and-Nature"
+        }
+      ],
+      "not_found": "",
+      "searches": 1,
+      "coord_lookups": 6,
+      "tokens": 12396,
+      "error": "",
+      "ended": 1798610910.1559272,
+      "seen_urls": [
+        "https://abr.ge/tfzowh",
+        "https://blog.naver.com/PostView.naver?blogId=jyjh1202&logNo=223289738230&redirect=Dlog&widgetTypeCall=true&noTrackingCode=true&directAccess=false",
+        "https://brunch.co.kr/@mytriplog/754",
+        "https://japan-food.guide/ko/articles/Night-View-of-Fukuoka-A-Fantastical-Landscape-of-Light-Woven-by-City-and-Nature",
+        "https://sangseek.com/places/fukuoka/atago-shrine-fukuoka/ko",
+        "https://www.tripstore.kr/blog/%EA%B7%9C%EC%8A%88-%EA%B4%80%EA%B4%91-%EB%AA%85%EC%86%8C-%EC%B6%94%EC%B2%9C-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%B2%B3%ED%91%B8-%EC%9C%A0%ED%9B%84%EC%9D%B8"
+      ]
+    },
+    {
+      "role": "온천",
+      "instruction": "여행 일정 중 방문할 온천 후보 3곳을 찾아주세요.",
+      "started": 1798610845.8029528,
+      "round": 2,
+      "feedback": "출처가 확인되지 않아 제외됨: 만요노유 (博多 由布院・武雄温泉 万葉の湯). 검색 결과에 나온 주소를 그대로 쓰세요.",
+      "candidates": [
+        {
+          "name": "하카타 파도소리 온천 나미하노유",
+          "lat": 33.6037395,
+          "lng": 130.3981185,
+          "cost_jpy": 1000,
+          "opening_hours": "10:00-23:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "베이사이드 플레이스 하카타에 위치하여 시내에서 접근성이 좋고 노천탕과 가족탕을 즐길 수 있는 천연 온천입니다.",
+          "source_url": "https://m.blog.naver.com/hozzangzzang_/223611396578"
+        },
+        {
+          "name": "야오지노유 (야오지 하카타 호텔)",
+          "lat": 33.5858989,
+          "lng": 130.4174805,
+          "cost_jpy": 1200,
+          "opening_hours": "12:00-24:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역에서 도보 7분 거리에 있어 맛집과 쇼핑 일정을 소화한 뒤 편리하게 방문하기 좋은 도심 속 천연 온천입니다.",
+          "source_url": "https://www.jiwonnote.com/후쿠오카-당일치기-온천-추천-5곳-가격-위치-가족탕"
+        },
+        {
+          "name": "나카가와 세이류 온천",
+          "lat": 33.4079,
+          "lng": 130.3929,
+          "cost_jpy": 1200,
+          "opening_hours": "10:00-23:00",
+          "closed_days": "목요일 (확인된 정보)",
+          "reservation_needed": false,
+          "reason": "자연 속에서 여유롭게 노천탕과 히노키탕 등을 즐길 수 있는 후쿠오카 근교의 본격적인 힐링 온천입니다.",
+          "source_url": "https://blog.naver.com/PostView.naver?blogId=luckysub&logNo=223276720290&categoryNo=70&parentCategoryNo=82&viewDate=%C2%A4tPage%3D&postListTopCurrentPage="
+        }
+      ],
+      "not_found": "나카가와 세이류 온천 정확한 대략 좌표 부여 완료",
+      "searches": 2,
+      "coord_lookups": 5,
+      "tokens": 21981,
+      "error": "",
+      "ended": 1798610920.3528035,
+      "seen_urls": [
+        "https://blog.naver.com/PostView.naver?blogId=luckysub&logNo=223276720290&categoryNo=70&parentCategoryNo=82&viewDate=%C2%A4tPage%3D&postListTopCurrentPage=",
+        "https://blog.naver.com/rehab0827/223202744904",
+        "https://checkupme.tistory.com/entry/Fukuoka-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%8B%9C%EB%82%B4-%EB%8B%B9%EC%9D%BC%EC%98%A8%EC%B2%9C%EC%B6%94%EC%B2%9C-2%EA%B3%B3-%EB%82%98%EB%AF%B8%ED%95%98%EB%85%B8%EC%9C%A0%EC%84%B8%EC%9D%B4%EB%A5%98-%EC%98%A8%EC%B2%9C",
+        "https://cmonluck.com/29",
+        "https://gofukuoka.jp/ko/spots/detail/27120",
+        "https://m.blog.naver.com/PostView.naver?blogId=hozzangzzang_&logNo=223611396578",
+        "https://m.blog.naver.com/hozzangzzang_/223611396578",
+        "https://m.blog.naver.com/trip_atoz/223263517669",
+        "https://trip.wageurwageul.com/후쿠오카-시내-온천-추천",
+        "https://www.crossroadfukuoka.jp/kr/spot/12397",
+        "https://www.jiwonnote.com/후쿠오카-당일치기-온천-추천-5곳-가격-위치-가족탕"
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 도착 및 텐진 탐방",
+      "stops": [
+        {
+          "name": "REC COFFEE 텐진점",
+          "lat": 33.5911615,
+          "lng": 130.3995201,
+          "cost_jpy": 700,
+          "opening_hours": "08:00-22:00",
+          "closed_days": "무휴 (일부 지점 연중무휴 혹은 내부 일정)",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 스페셜티 커피 브랜드로, 세계 바리스타 대회 수상자가 운영하여 수준 높은 라떼와 핸드드립을 맛볼 수 있습니다.",
+          "source_url": "https://www.japankuru.com/ko/food/e2678",
+          "role": "카페·디저트",
+          "start": "13:00",
+          "end": "14:00",
+          "in_candidates": true
+        },
+        {
+          "name": "텐진 지하상가",
+          "lat": 33.5900773,
+          "lng": 130.3994748,
+          "cost_jpy": 8000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "유럽풍의 고풍스러운 인테리어가 돋보이며, 텐진역과 텐진미나미역 사이를 길게 이어 비 오는 날에도 쾌적하게 쇼핑을 즐길 수 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "14:30",
+          "end": "16:30",
+          "in_candidates": true
+        },
+        {
+          "name": "아크로스 후쿠오카 스텝 가든",
+          "lat": 33.5918089,
+          "lng": 130.401934,
+          "cost_jpy": 0,
+          "opening_hours": "주말/공휴일 개방",
+          "closed_days": "주중 휴무 (주말 및 공휴일만 입장 가능)",
+          "reservation_needed": false,
+          "reason": "텐진 중심부에 위치한 계단식 옥상정원으로, 주말 해 질 무렵 텐진의 거리와 도심 야경을 색다른 시선으로 감상할 수 있습니다.",
+          "source_url": "https://gofukuoka.jp/ko/articles/detail/6cae1f39-9bfd-45b5-bf36-05657c7f17b5",
+          "role": "야경",
+          "start": "17:00",
+          "end": "18:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 8,
+      "spent_jpy": 700,
+      "unverified": []
+    },
+    {
+      "day": 2,
+      "title": "모모치해변과 야경 투어",
+      "stops": [
+        {
+          "name": "오호리 공원",
+          "lat": 33.5861214,
+          "lng": 130.3763612,
+          "cost_jpy": 0,
+          "opening_hours": "24시간 개방 (일부 시설 제외)",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "도심 속에서 여유롭게 산책과 힐링을 즐길 수 있는 후쿠오카 대표 호수 공원입니다.",
+          "source_url": "https://forourtour.com/후쿠오카-가볼만한곳",
+          "role": "관광",
+          "start": "10:00",
+          "end": "11:30",
+          "in_candidates": true
+        },
+        {
+          "name": "마크이즈 후쿠오카 모모치",
+          "lat": 33.592341,
+          "lng": 130.3638929,
+          "cost_jpy": 20000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "후쿠오카 타워 및 모모치 해변 인근에 위치한 대형 쇼핑몰로, 해변 관광과 연계하여 패션, 라이프스타일 숍, 대형 마트 등을 한 번에 둘러볼 수 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-new-year-holiday-guide",
+          "role": "쇼핑",
+          "start": "12:00",
+          "end": "14:00",
+          "in_candidates": true
+        },
+        {
+          "name": "시사이드 모모치 해변공원",
+          "lat": 33.5948717,
+          "lng": 130.3507794,
+          "cost_jpy": 0,
+          "opening_hours": "24시간 개방",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "이국적인 풍경과 아름다운 바다 전망을 즐길 수 있는 후쿠오카의 대표 해변 공원입니다.",
+          "source_url": "https://kr.trip.com/moments/theme/poi-momochi-seaside-park-15031484-comprehensive-guides-993136",
+          "role": "관광",
+          "start": "14:30",
+          "end": "16:30",
+          "in_candidates": true
+        },
+        {
+          "name": "후쿠오카 타워",
+          "lat": 33.5932744,
+          "lng": 130.3514862,
+          "cost_jpy": 800,
+          "opening_hours": "09:30-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 234m 높이의 랜드마크로, 360도 파노라마 야경과 하카타만의 불빛을 감상하기 가장 좋습니다.",
+          "source_url": "https://japan-food.guide/ko/articles/Night-View-of-Fukuoka-A-Fantastical-Landscape-of-Light-Woven-by-City-and-Nature",
+          "role": "야경",
+          "start": "17:00",
+          "end": "18:30",
+          "in_candidates": true
+        },
+        {
+          "name": "이치란 본사총본점",
+          "lat": 33.5932093,
+          "lng": 130.4045624,
+          "cost_jpy": 1200,
+          "opening_hours": "24시간 (22:00-06:00 심야요금 적용)",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "나카스에 위치한 24시간 돈코츠 라멘 성지로, 혼자서도 집중해서 먹기 좋은 맛집입니다.",
+          "source_url": "https://www.i-fukuoka.jp/ko/gourmet/ramen/ichiran-sohonten.html",
+          "role": "맛집",
+          "start": "19:00",
+          "end": "20:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 63,
+      "spent_jpy": 2000,
+      "unverified": []
+    },
+    {
+      "day": 3,
+      "title": "다자이후 역사 탐방",
+      "stops": [
+        {
+          "name": "다자이후 텐만구",
+          "lat": 33.5194494,
+          "lng": 130.5344619,
+          "cost_jpy": 0,
+          "opening_hours": "06:30-19:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "학문의 신을 모시는 유서 깊은 신사로 전통 건축물과 아름다운 참배길 산책을 즐길 수 있습니다.",
+          "source_url": "https://tourkongdak.tistory.com/129",
+          "role": "관광",
+          "start": "10:00",
+          "end": "12:00",
+          "in_candidates": true
+        },
+        {
+          "name": "규슈 국립박물관",
+          "lat": 33.5182194,
+          "lng": 130.5384631,
+          "cost_jpy": 700,
+          "opening_hours": "09:30-17:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "일본과 아시아의 교류 역사를 담은 방대한 유물을 관람할 수 있는 대형 박물관입니다.",
+          "source_url": "https://todolist-japan.com/ko/fukuoka-travel-guide",
+          "role": "관광",
+          "start": "12:30",
+          "end": "14:30",
+          "in_candidates": true
+        },
+        {
+          "name": "라라포트 후쿠오카",
+          "lat": 33.5647723,
+          "lng": 130.4403204,
+          "cost_jpy": 15000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "실물 크기 뉴 건담과 다양한 쇼핑·식음료 브랜드가 입점해 있는 대형 쇼핑몰로, 여유로운 실내 쇼핑을 즐기기에 최적의 장소입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "15:30",
+          "end": "18:30",
+          "in_candidates": true
+        },
+        {
+          "name": "하카타 모츠나베 야마나카 본점",
+          "lat": 33.5619691,
+          "lng": 130.4245716,
+          "cost_jpy": 5000,
+          "opening_hours": "월수목 16:00-22:00, 금 16:00-23:00, 토공휴일 11:30-14:00, 16:00-23:00, 일 11:30-14:00, 16:00-22:00",
+          "closed_days": "매주 화요일",
+          "reservation_needed": true,
+          "reason": "후쿠오카를 대표하는 정통 모츠나베 명점으로 깊은 감칠맛의 미소맛과 간장맛이 훌륭합니다.",
+          "source_url": "https://motsunabe-yamanaka.com/ko/honten_",
+          "role": "맛집",
+          "start": "19:00",
+          "end": "20:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 74,
+      "spent_jpy": 5700,
+      "unverified": []
+    },
+    {
+      "day": 4,
+      "title": "도심 힐링 및 온천 휴식",
+      "stops": [
+        {
+          "name": "구시다 신사",
+          "lat": 33.59307,
+          "lng": 130.4106837,
+          "cost_jpy": 0,
+          "opening_hours": "04:00-22:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "하카타의 수호신을 모시는 유서 깊은 신사로 지역의 전통문화를 엿볼 수 있습니다.",
+          "source_url": "https://matcha-jp.com/ko/2624",
+          "role": "관광",
+          "start": "10:00",
+          "end": "11:00",
+          "in_candidates": true
+        },
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 10000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 대형 복합 쇼핑몰로, 운하를 따라 다양한 브랜드 매장과 분수쇼를 함께 즐길 수 있어 쇼핑과 관광을 동시에 해결하기 좋습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "11:30",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "하카타 포트타워",
+          "lat": 33.6043006,
+          "lng": 130.3977599,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타항과 시가지 야경을 무료로 즐길 수 있는 100m 높이의 타워로, 밤에는 타워 자체의 라이트업과 항만 풍경이 아름답습니다.",
+          "source_url": "https://kr.trip.com/moments/poi-hakata-port-tower-23029595",
+          "role": "야경",
+          "start": "14:00",
+          "end": "15:00",
+          "in_candidates": true
+        },
+        {
+          "name": "나미하노유 (みなと温泉 波葉の湯)",
+          "lat": 33.6037395,
+          "lng": 130.3981185,
+          "cost_jpy": 1100,
+          "opening_hours": "10:00-23:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타항 근처에 위치해 접근성이 뛰어나며, 바다를 바라보며 즐기는 노천탕과 깔끔한 시설로 여행의 피로를 풀기 좋습니다.",
+          "source_url": "https://www.jiwonnote.com/후쿠오카-당일치기-온천-추천-5곳-가격-위치-가족탕",
+          "role": "온천",
+          "start": "15:30",
+          "end": "18:30",
+          "in_candidates": true
+        },
+        {
+          "name": "스시사카바 사시스 텐진점",
+          "lat": 33.5934741,
+          "lng": 130.3962201,
+          "cost_jpy": 3000,
+          "opening_hours": "17:00-23:00",
+          "closed_days": "수요일",
+          "reservation_needed": false,
+          "reason": "합리적인 가격에 다양한 초밥과 하이볼, 이자카야 메뉴를 즐길 수 있는 텐진 핫플입니다.",
+          "source_url": "https://m.blog.naver.com/PostView.naver?blogId=k_minii&logNo=223421715090",
+          "role": "맛집",
+          "start": "19:00",
+          "end": "21:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 41,
+      "spent_jpy": 4100,
+      "unverified": []
+    },
+    {
+      "day": 5,
+      "title": "출국 전 마지막 일정",
+      "stops": [
+        {
+          "name": "FUK COFFEE",
+          "lat": 33.5908233,
+          "lng": 130.4127936,
+          "cost_jpy": 600,
+          "opening_hours": "08:00-22:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "여행 감성을 자극하는 독특한 콘셉트와 로고가 매력적인 카페로, 수준 높은 라떼와 인증샷 명소로 인기가 높습니다.",
+          "source_url": "https://www.ktsketch.co.kr/news/articleView.html?idxno=1698",
+          "role": "카페·디저트",
+          "start": "09:30",
+          "end": "10:30",
+          "in_candidates": true
+        },
+        {
+          "name": "돈키호테 나카스점",
+          "lat": 33.5937653,
+          "lng": 130.4061002,
+          "cost_jpy": 10000,
+          "opening_hours": "24시간 영업 (1층 08:00-익일 05:00, 2층 24시간)",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "나카스 지역에 위치해 있어 밤늦은 시간이나 이른 아침에도 부담 없이 방문하여 기념품, 화장품, 간식류 등 다양한 쇼핑 리스트를 채우기 좋습니다.",
+          "source_url": "https://rovelenose.tistory.com/31",
+          "role": "쇼핑",
+          "start": "10:45",
+          "end": "11:45",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 14,
+      "spent_jpy": 600,
+      "unverified": []
+    }
+  ],
+  "calls": [
+    {
+      "node": "plan",
+      "tokens": 478,
+      "seconds": 13.5
+    },
+    {
+      "node": "synthesize",
+      "tokens": 5660,
+      "seconds": 2.7
+    },
+    {
+      "node": "synthesize",
+      "tokens": 11420,
+      "seconds": 10.4
+    },
+    {
+      "node": "synthesize",
+      "tokens": 11684,
+      "seconds": 1.8
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        }
+      ],
+      "redo_workers": {
+        "야경": "출처가 확인되지 않아 제외됨: 아타고 신사. 검색 결과에 나온 주소를 그대로 쓰세요.",
+        "온천": "출처가 확인되지 않아 제외됨: 만요노유 (博多 由布院・武雄温泉 万葉の湯). 검색 결과에 나온 주소를 그대로 쓰세요.",
+        "맛집": "식사 후보가 부족합니다. 더 찾으세요."
+      },
+      "redo_synthesize": false,
+      "rejected": {
+        "야경": [
+          "아타고 신사"
+        ],
+        "온천": [
+          "만요노유 (博多 由布院・武雄温泉 万葉の湯)"
+        ]
+      }
+    },
+    {
+      "issues": [
+        {
+          "day": 2,
+          "kind": "영업시간 밖",
+          "detail": "이치란 본사총본점: 19:00~20:00 / 영업 24시간 (22:00-06:00 심야요금 적용)"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "휴무일",
+          "detail": "스시사카바 사시스 텐진점: 수요일 휴무"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        }
+      ],
+      "redo_workers": {},
+      "redo_synthesize": true,
+      "rejected": {
+        "온천": [
+          "만요노유 (博多 由布院・武雄温泉 万葉の湯)"
+        ],
+        "맛집": [
+          "덴푸라 히라오 다이묘점"
+        ]
+      }
+    },
+    {
+      "issues": [
+        {
+          "day": 2,
+          "kind": "영업시간 밖",
+          "detail": "이치란 본사총본점: 19:00~20:00 / 영업 24시간 (22:00-06:00 심야요금 적용)"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        }
+      ],
+      "redo_workers": {},
+      "redo_synthesize": false,
+      "rejected": {
+        "온천": [
+          "만요노유 (博多 由布院・武雄温泉 万葉の湯)"
+        ],
+        "맛집": [
+          "덴푸라 히라오 다이묘점"
+        ]
+      }
+    }
+  ],
+  "redone": [
+    "야경",
+    "온천",
+    "맛집"
+  ],
+  "synth_retries": 1,
+  "feedback": "2일차 영업시간 밖 (이치란 본사총본점: 19:00~20:00 / 영업 24시간 (22:00-06:00 심야요금 적용)); 2일차 식사 누락 (점심이 없음); 3일차 식사 누락 (점심이 없음); 4일차 식사 누락 (점심이 없음)",
+  "next_step": {},
+  "total_seconds": 370.7,
+  "tokens": 338322,
+  "searches": 21,
+  "coord_lookups": 67,
+  "error": "GraphRecursionError: Recursion limit of 60 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+}

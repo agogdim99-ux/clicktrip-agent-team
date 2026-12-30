@@ -1,0 +1,171 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "tasks": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 알맞게 방문할 맛집 후보 4곳을 찾아주세요."
+    }
+  ],
+  "results": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 알맞게 방문할 맛집 후보 4곳을 찾아주세요.",
+      "started": 1798608419.0638428,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "텐진 신신라멘 (Shin Shin Ramen Tenjin)",
+          "lat": 33.5927624,
+          "lng": 130.3968928,
+          "cost_jpy": 1200,
+          "opening_hours": "11:00-03:00 (점포별 상이할 수 있음)",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 진하고 부드러운 돈코츠 라멘 맛집으로 1일 여행 중 가볍게 방문하기 좋습니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants"
+        },
+        {
+          "name": "키와미야 함바그 텐진점 (Kiwamiya)",
+          "lat": 33.586899,
+          "lng": 130.3948038,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "자신이 직접 달궈진 돌판에 와규 함박스테이크를 구워 먹는 재미와 뛰어난 육즙을 자랑하는 필수 맛집입니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants"
+        },
+        {
+          "name": "효탄스시 (Hyotan Sushi)",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-14:30, 17:00-21:00",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "신선한 네타와 가성비 넘치는 구성으로 현지인과 관광객 모두에게 사랑받는 텐진의 대표 스시야입니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants"
+        },
+        {
+          "name": "모츠나베 라쿠텐치 텐진점 (Rakutenchi)",
+          "lat": 33.5863228,
+          "lng": 130.3973807,
+          "cost_jpy": 3000,
+          "opening_hours": "17:00-23:00",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "산더미처럼 쌓아 올린 부추와 진한 국물이 매력적인 정통 후쿠오카 곱창전골 전문점입니다.",
+          "source_url": "https://zayeon2.com?p=666"
+        }
+      ],
+      "not_found": "각 맛집의 정확한 연중무휴 여부 및 구체적인 브레이크타임은 방문 시점에 따라 변동될 수 있습니다.",
+      "searches": 1,
+      "coord_lookups": 5,
+      "tokens": 11067,
+      "error": "",
+      "ended": 1798608454.4995522,
+      "seen_urls": [
+        "https://bombiaa.tistory.com/entry/후쿠오카에서-꼭-가봐야-할-맛집-리스트-텐진-포함",
+        "https://kr.trip.com/blog/fukuoka-trip-restaurants",
+        "https://v.daum.net/v/32exy5Ii7i?f=m",
+        "https://www.trvlogue.com/ko/fukuoka-ramen-ikkousha-shinshin-review",
+        "https://www.youtube.com/watch?v=3Q0a9Ntn8es",
+        "https://zayeon2.com?p=666"
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 미식 탐방",
+      "stops": [
+        {
+          "name": "텐진 신신라멘 (Shin Shin Ramen Tenjin)",
+          "lat": 33.5927624,
+          "lng": 130.3968928,
+          "cost_jpy": 1200,
+          "opening_hours": "11:00-03:00 (점포별 상이할 수 있음)",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 진하고 부드러운 돈코츠 라멘 맛집으로 1일 여행 중 가볍게 방문하기 좋습니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:00",
+          "in_candidates": true
+        },
+        {
+          "name": "효탄스시 (Hyotan Sushi)",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-14:30, 17:00-21:00",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "신선한 네타와 가성비 넘치는 구성으로 현지인과 관광객 모두에게 사랑받는 텐진의 대표 스시야입니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants",
+          "role": "맛집",
+          "start": "13:30",
+          "end": "14:30",
+          "in_candidates": true
+        },
+        {
+          "name": "키와미야 함바그 텐진점 (Kiwamiya)",
+          "lat": 33.586899,
+          "lng": 130.3948038,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "자신이 직접 달궈진 돌판에 와규 함박스테이크를 구워 먹는 재미와 뛰어난 육즙을 자랑하는 필수 맛집입니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants",
+          "role": "맛집",
+          "start": "17:00",
+          "end": "18:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 17,
+      "spent_jpy": 6200,
+      "unverified": []
+    }
+  ],
+  "calls": [
+    {
+      "node": "plan",
+      "tokens": 260,
+      "seconds": 4.9
+    },
+    {
+      "node": "synthesize",
+      "tokens": 1129,
+      "seconds": 1.2
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [],
+      "redo_workers": {},
+      "redo_synthesize": false,
+      "rejected": {}
+    }
+  ],
+  "redone": [],
+  "feedback": "",
+  "next_step": {},
+  "total_seconds": 48.0,
+  "tokens": 12456,
+  "searches": 1,
+  "coord_lookups": 5,
+  "error": ""
+}

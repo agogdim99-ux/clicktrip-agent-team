@@ -1,0 +1,277 @@
+{
+  "request": {
+    "days": 5,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "80~120만 원",
+    "interests": [
+      "맛집",
+      "관광명소",
+      "쇼핑",
+      "야경"
+    ],
+    "onsenIncluded": true
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 도착 및 시내 투어",
+      "stops": [
+        {
+          "name": "이치란 하카타점",
+          "lat": 33.5901116,
+          "lng": 130.4183546,
+          "cost_jpy": 1000,
+          "opening_hours": "09:00-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타역 근처에서 깊고 진한 돈코츠 라멘을 맛볼 수 있는 유명 맛집입니다.",
+          "source_url": "https://www.crossroadfukuoka.jp/kr/inbound-shop/15139",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 1200,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "캐널시티 휴관일 준함",
+          "reservation_needed": false,
+          "reason": "다양한 상점과 아름다운 분수쇼를 즐길 수 있는 복합 쇼핑몰입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "14:00",
+          "end": "17:00",
+          "in_candidates": true
+        },
+        {
+          "name": "후쿠오카 타워",
+          "lat": 33.5932744,
+          "lng": 130.3514862,
+          "cost_jpy": 1000,
+          "opening_hours": "09:30-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "후쿠오카 시내와 모모치 해변의 아름다운 야경을 조망할 수 있는 명소입니다.",
+          "source_url": "https://southkrtraver.com/35",
+          "role": "야경",
+          "start": "19:00",
+          "end": "21:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 45,
+      "spent_jpy": 2000,
+      "unverified": []
+    },
+    {
+      "day": 2,
+      "title": "다자이후 및 쇼핑·철판구이 저녁",
+      "stops": [
+        {
+          "name": "라라포트 후쿠오카",
+          "lat": 33.5647723,
+          "lng": 130.4403204,
+          "cost_jpy": 3000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "실물 크기 건담 동상과 다양한 쇼핑·엔터테인먼트 시설이 있는 복합 쇼핑몰입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "14:00",
+          "end": "16:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 0,
+      "unverified": [
+        "다자이후 텐만구",
+        "텐진호르몬 하카타역점"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "유후인 힐링 및 온천 일정",
+      "stops": [
+        {
+          "name": "유후마부시 신 본점",
+          "lat": 33.2642,
+          "lng": 131.3643,
+          "cost_jpy": 2950,
+          "opening_hours": "10:30-17:30",
+          "closed_days": "화요일",
+          "reservation_needed": false,
+          "reason": "유후인 긴린코 호수 근처에서 맛보는 특색 있는 분고규 솥밥 맛집입니다.",
+          "source_url": "https://kr.hoshinoresorts.com/guide/area/kyushu/oita/yufuin/yuhuin-lunch",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "14:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 2950,
+      "unverified": [
+        "유후다케 온천"
+      ]
+    },
+    {
+      "day": 4,
+      "title": "여유로운 시내 맛집 탐방",
+      "stops": [],
+      "travel_minutes": 0,
+      "spent_jpy": 0,
+      "unverified": [
+        "텐진호르몬 하카타역점"
+      ]
+    },
+    {
+      "day": 5,
+      "title": "마지막 날 아침 식사 및 출국 준비",
+      "stops": [
+        {
+          "name": "이치란 하카타점",
+          "lat": 33.5901116,
+          "lng": 130.4183546,
+          "cost_jpy": 1000,
+          "opening_hours": "09:00-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타역 근처에서 깊고 진한 돈코츠 라멘을 맛볼 수 있는 유명 맛집입니다.",
+          "source_url": "https://www.crossroadfukuoka.jp/kr/inbound-shop/15139",
+          "role": "맛집",
+          "start": "10:00",
+          "end": "11:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 1000,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "다자이후 텐만구"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "후보에 없는 장소",
+          "detail": "유후다케 온천"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "장소 중복",
+          "detail": "캐널시티 하카타 와 캐널시티 하카타"
+        },
+        {
+          "day": 4,
+          "kind": "장소 중복",
+          "detail": "라라포트 후쿠오카 와 라라포트 후쿠오카"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 5,
+          "kind": "장소 중복",
+          "detail": "이치란 하카타점 와 이치란 하카타점"
+        }
+      ],
+      "candidates_found": 7,
+      "candidates_valid": 5
+    },
+    {
+      "issues": [
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "다자이후 텐만구"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "텐진호르몬 하카타역점"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "후보에 없는 장소",
+          "detail": "유후다케 온천"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "후보에 없는 장소",
+          "detail": "텐진호르몬 하카타역점"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 5,
+          "kind": "장소 중복",
+          "detail": "이치란 하카타점 와 이치란 하카타점"
+        }
+      ],
+      "candidates_found": 8,
+      "candidates_valid": 5
+    }
+  ],
+  "tokens": 195298,
+  "searches": 9,
+  "coord_lookups": 9,
+  "error": "",
+  "total_seconds": 60.0
+}

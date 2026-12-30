@@ -1,0 +1,157 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "tasks": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 맞게 맛집 후보를 3곳 찾아주세요."
+    }
+  ],
+  "results": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 맞게 맛집 후보를 3곳 찾아주세요.",
+      "started": 1798607793.5527117,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "키와미야 함바그 파르코점 (Kiwamiya Tenjin Parco)",
+          "lat": 33.5907958,
+          "lng": 130.3986074,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-20:30",
+          "closed_days": "연중무휴 (백화점 휴무일 연동)",
+          "reservation_needed": false,
+          "reason": "후쿠오카의 대표적인 줄 서서 먹는 함바그 맛집으로, 개인 돌판에 직접 구워 먹는 재미와 뛰어난 맛을 자랑합니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants"
+        },
+        {
+          "name": "효탄스시 본점 (Hyotan Sushi)",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-20:30 (브레이크타임 14:30-17:00)",
+          "closed_days": "부정기 휴무 (점검일 제외 매일 영업)",
+          "reservation_needed": false,
+          "reason": "현지인과 관광객 모두에게 사랑받는 가성비와 신선함을 갖춘 텐진의 대표 스시 전문점입니다.",
+          "source_url": "https://m.blog.naver.com/comely_leeu/223500119502"
+        },
+        {
+          "name": "원조 모츠나베 라쿠텐치 텐진본점 (Rakutenchi Tenjin)",
+          "lat": 33.5907958,
+          "lng": 130.3986074,
+          "cost_jpy": 1800,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "푸짐한 부추와 양배추, 고소한 대창 전골을 맛볼 수 있는 전통 있는 모츠나베 명가입니다.",
+          "source_url": "https://m.blog.naver.com/hansso0422/223271550535?rvid=746581ED5827EDD77268EC56F27DB5E270B2&targetKeyword=%ED%85%90%EC%A7%84%EB%AA%A8%EC%B8%A0%EB%82%98%EB%B2%A0%EB%A7%9B%EB%9F%91"
+        }
+      ],
+      "not_found": "",
+      "searches": 3,
+      "coord_lookups": 4,
+      "tokens": 41688,
+      "error": "",
+      "ended": 1798607811.815289,
+      "seen_urls": [
+        "https://basang.tistory.com/entry/3%ED%8E%B8-%EC%8B%9C%EB%B6%80%EC%95%BC-%EB%9F%B0%EC%B9%98-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C-7%EC%84%A0-%EB%8F%84%EC%BF%84-%EC%97%AC%ED%96%89-%EC%A4%91-%ED%98%84%EC%A7%80%EC%9D%B8-%EC%B6%94%EC%B2%9C-%EC%A0%90%EC%8B%AC-%EB%A0%88%EC%8A%A4%ED%86%A0%EB%9E%91-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0",
+        "https://finally839.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%95%BC%ED%83%80%EC%9D%B4-%EC%B6%94%EC%B2%9C-%EB%82%98%EC%B9%B4%EC%8A%A4-vs-%ED%85%90%EC%A7%84-%EC%9D%B8%EA%B8%B0-%EA%B0%80%EA%B2%8C-%EB%A9%94%EB%89%B4-%EC%9D%B4%EC%9A%A9%EB%B2%95",
+        "https://ko.seeing-japan.com/912",
+        "https://kr.trip.com/blog/fukuoka-trip-restaurants",
+        "https://kr.trip.com/moments/theme/poi-hyotan-sushi-20456687-guides-993135",
+        "https://ljs960314.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%AA%A8%EC%B8%A0%EB%82%98%EB%B2%A0-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C%EB%9D%BC%EC%BF%A0%ED%85%90%EC%B9%98-%ED%85%90%EC%A7%84-%EB%B3%B8%EC%A0%90",
+        "https://locally.matcha-jp.com/ko/25890",
+        "https://m.blog.naver.com/comely_leeu/223500119502",
+        "https://m.blog.naver.com/hansso0422/223271550535?rvid=746581ED5827EDD77268EC56F27DB5E270B2&targetKeyword=%ED%85%90%EC%A7%84%EB%AA%A8%EC%B8%A0%EB%82%98%EB%B2%A0%EB%A7%9B%EC%A7%91",
+        "https://m.blog.naver.com/kangarooj/224172900140",
+        "https://m.blog.naver.com/wjstkdgussla/224116081502",
+        "https://m.blog.naver.com/wjstkdgussla/224508749296",
+        "https://pingclab.com/place/shinshin-ramen-tenjin.html",
+        "https://sangseek.com/sangseeks/fukuoka-lA3cYBkqAZszUC0CW0J4/ko",
+        "https://shortmouthnagne.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%A4%84%EC%84%9C%EB%8A%94-%EB%A7%9B%EC%A7%91-%ED%82%A4%EC%99%80%EB%AF%B8%EC%95%BC-%ED%95%A8%EB%B0%94%EA%B7%B8-%ED%85%90%EC%A7%84-%ED%8F%89%EC%9D%BC-%EC%98%A4%ED%94%88%EB%9F%B0-%EC%9B%A8%EC%9D%B4%ED%8C%85",
+        "https://whatever-kim.tistory.com/381",
+        "https://www.facebook.com/p/%EC%B1%99%EB%8B%88%EC%95%BC-61583618303133",
+        "https://yangbaeng.tistory.com/entry/%ED%82%A4%EC%99%80%EB%AF%B8%EC%95%BC-%ED%95%A8%EB%B0%94%EA%B7%B8%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%EA%B0%80-%EC%B2%98%EC%9D%8C%EC%9D%B4%EB%9D%BC%EB%A9%B4-%EB%B0%98%EB%93%9C%EC%8B%9C-%EA%B0%80%EC%95%BC%ED%95%A0-%EC%8B%9D%EB%8B%B9"
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 미식 여행",
+      "stops": [
+        {
+          "name": "키와미야 함바그 파르코점 (Kiwamiya Tenjin Parco)",
+          "lat": 33.5907958,
+          "lng": 130.3986074,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-20:30",
+          "closed_days": "연중무휴 (백화점 휴무일 연동)",
+          "reservation_needed": false,
+          "reason": "후쿠오카의 대표적인 줄 서서 먹는 함바그 맛집으로, 개인 돌판에 직접 구워 먹는 재미와 뛰어난 맛을 자랑합니다.",
+          "source_url": "https://kr.trip.com/blog/fukuoka-trip-restaurants",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "효탄스시 본점 (Hyotan Sushi)",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-20:30 (브레이크타임 14:30-17:00)",
+          "closed_days": "부정기 휴무 (점검일 제외 매일 영업)",
+          "reservation_needed": false,
+          "reason": "현지인과 관광객 모두에게 사랑받는 가성비와 신선함을 갖춘 텐진의 대표 스시 전문점입니다.",
+          "source_url": "https://m.blog.naver.com/comely_leeu/223500119502",
+          "role": "맛집",
+          "start": "17:30",
+          "end": "19:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 3,
+      "spent_jpy": 5500,
+      "unverified": []
+    }
+  ],
+  "calls": [
+    {
+      "node": "plan",
+      "tokens": 257,
+      "seconds": 4.3
+    },
+    {
+      "node": "synthesize",
+      "tokens": 738,
+      "seconds": 6.9
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [],
+      "redo_workers": {},
+      "redo_synthesize": false,
+      "rejected": {
+        "맛집": [
+          "원조 모츠나베 라쿠텐치 텐진본점 (Rakutenchi Tenjin)"
+        ]
+      }
+    }
+  ],
+  "redone": [],
+  "feedback": "",
+  "next_step": {},
+  "total_seconds": 32.9
+}

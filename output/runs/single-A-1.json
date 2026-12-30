@@ -1,0 +1,65 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 맛집 탐방 1일차",
+      "stops": [
+        {
+          "name": "Shin Shin",
+          "lat": 33.5927624,
+          "lng": 130.3968928,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-03:00",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "후쿠오카의 대표적인 인기 돈코츠 라멘 맛집으로 점심 식사로 제격입니다.",
+          "source_url": "https://www.mhns.co.kr/news/articleView.html?idxno=211323",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:00",
+          "in_candidates": true
+        },
+        {
+          "name": "오노노하나레",
+          "lat": 33.5927281,
+          "lng": 130.3936812,
+          "cost_jpy": 3500,
+          "opening_hours": "11:30-14:30, 17:00-22:00",
+          "closed_days": "불명",
+          "reservation_needed": false,
+          "reason": "신선한 숙성 스시와 다채로운 코스 요리를 즐길 수 있는 유명 이자카야 겸 맛집입니다.",
+          "source_url": "https://www.mhns.co.kr/news/articleView.html?idxno=211323",
+          "role": "맛집",
+          "start": "18:00",
+          "end": "20:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 6,
+      "spent_jpy": 4500,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [],
+      "candidates_found": 2,
+      "candidates_valid": 2
+    }
+  ],
+  "tokens": 24943,
+  "searches": 1,
+  "coord_lookups": 12,
+  "error": "",
+  "total_seconds": 56.1
+}

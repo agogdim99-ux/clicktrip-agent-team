@@ -1,0 +1,145 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "tasks": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 알맞게 방문할 맛집 후보를 3곳 찾아주세요."
+    }
+  ],
+  "results": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 알맞게 방문할 맛집 후보를 3곳 찾아주세요.",
+      "started": 1798609117.5988362,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "하카타라멘 신신 텐진본점",
+          "lat": 33.5912,
+          "lng": 130.3986,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-03:00 (일요일은 11:00-00:00)",
+          "closed_days": "무휴 (연중무휴)",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 3대 돈코츠 라멘 중 하나로, 대중적이고 진한 육수 맛이 일품인 현지 인기 맛집입니다.",
+          "source_url": "https://luckysevens.tistory.com/2367"
+        },
+        {
+          "name": "원조 모츠나베 라쿠텐치 텐진본점",
+          "lat": 33.5903,
+          "lng": 130.3998,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "무휴 (연중무휴)",
+          "reservation_needed": false,
+          "reason": "관광객과 현지인 모두에게 사랑받는 전통 모츠나베 전문점으로, 진한 국물과 푸짐한 야채를 즐길 수 있습니다.",
+          "source_url": "https://luckysevens.tistory.com/2367"
+        },
+        {
+          "name": "이치란 라멘 본점",
+          "lat": 33.5903,
+          "lng": 130.3998,
+          "cost_jpy": 1200,
+          "opening_hours": "24시간 영업",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "건물 전체가 이치란인 후쿠오카 본점으로, 독서실 형태의 1인석에서 취향에 맞춘 돈코츠 라멘을 즐길 수 있어 혼자 여행하는 이에게 최적입니다.",
+          "source_url": "https://www.mhns.co.kr/news/articleView.html?idxno=211323"
+        }
+      ],
+      "not_found": "",
+      "searches": 1,
+      "coord_lookups": 4,
+      "tokens": 11529,
+      "error": "",
+      "ended": 1798609137.3497596,
+      "seen_urls": [
+        "https://blog.naver.com/PostView.naver?blogId=nau2001&logNo=224047673050",
+        "https://luckysevens.tistory.com/2367",
+        "https://summer2summer.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%ED%85%90%EC%A7%84-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C-%EB%9D%BC%EB%A9%98-%EB%AA%A8%EC%B8%A0%EB%82%98%EB%B2%A0%EB%A1%9C-%EC%A6%90%EA%B8%B0%EB%8A%94-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%98%84%EC%A7%80%EC%9D%B8-%ED%94%BD-%EB%AF%B8%EC%8B%9D-%EC%97%AC%ED%96%89",
+        "https://triple.guide/trips/lounge/itineraries/c21eb7cf-b682-4cf4-bb5f-4e820d3bfde4",
+        "https://www.mhns.co.kr/news/articleView.html?idxno=211323",
+        "https://www.youtube.com/watch?v=zB_I5S1_3og"
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 맛집 탐방",
+      "stops": [
+        {
+          "name": "하카타라멘 신신 텐진본점",
+          "lat": 33.5912,
+          "lng": 130.3986,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-03:00 (일요일은 11:00-00:00)",
+          "closed_days": "무휴 (연중무휴)",
+          "reservation_needed": false,
+          "reason": "후쿠오카를 대표하는 3대 돈코츠 라멘 중 하나로, 대중적이고 진한 육수 맛이 일품인 현지 인기 맛집입니다.",
+          "source_url": "https://luckysevens.tistory.com/2367",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "원조 모츠나베 라쿠텐치 텐진본점",
+          "lat": 33.5903,
+          "lng": 130.3998,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "무휴 (연중무휴)",
+          "reservation_needed": false,
+          "reason": "관광객과 현지인 모두에게 사랑받는 전통 모츠나베 전문점으로, 진한 국물과 푸짐한 야채를 즐길 수 있습니다.",
+          "source_url": "https://luckysevens.tistory.com/2367",
+          "role": "맛집",
+          "start": "18:00",
+          "end": "19:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 3,
+      "spent_jpy": 3000,
+      "unverified": []
+    }
+  ],
+  "calls": [
+    {
+      "node": "plan",
+      "tokens": 260,
+      "seconds": 12.7
+    },
+    {
+      "node": "synthesize",
+      "tokens": 873,
+      "seconds": 0.9
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [],
+      "redo_workers": {},
+      "redo_synthesize": false,
+      "rejected": {}
+    }
+  ],
+  "redone": [],
+  "feedback": "",
+  "next_step": {},
+  "total_seconds": 36.9,
+  "tokens": 12662,
+  "searches": 1,
+  "coord_lookups": 4,
+  "error": ""
+}

@@ -1,0 +1,82 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 맛집 탐방 일정",
+      "stops": [
+        {
+          "name": "하카타 잇소우 본점",
+          "lat": 33.5863665,
+          "lng": 130.4251099,
+          "cost_jpy": 1100,
+          "opening_hours": "11:00-00:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "진한 돈코츠 육수가 매력적인 후쿠오카 대표 라멘 맛집입니다.",
+          "source_url": "https://www.tripstore.kr/blog/후쿠오카-맛집-추천-리스트",
+          "role": "맛집",
+          "start": "11:30",
+          "end": "12:30",
+          "in_candidates": true
+        },
+        {
+          "name": "하카타 잇소우 본점",
+          "lat": 33.5863665,
+          "lng": 130.4251099,
+          "cost_jpy": 1100,
+          "opening_hours": "11:00-00:00",
+          "closed_days": "비정기휴무",
+          "reservation_needed": false,
+          "reason": "진한 돈코츠 육수가 매력적인 후쿠오카 대표 라멘 맛집입니다.",
+          "source_url": "https://www.tripstore.kr/blog/후쿠오카-맛집-추천-리스트",
+          "role": "맛집",
+          "start": "18:30",
+          "end": "19:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 2200,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        }
+      ],
+      "candidates_found": 1,
+      "candidates_valid": 1
+    },
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "장소 중복",
+          "detail": "하카타 잇소우 본점 와 하카타 잇소우 본점"
+        }
+      ],
+      "candidates_found": 1,
+      "candidates_valid": 1
+    }
+  ],
+  "tokens": 23050,
+  "searches": 1,
+  "coord_lookups": 4,
+  "error": "",
+  "total_seconds": 48.8
+}

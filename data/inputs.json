@@ -1,0 +1,5 @@
+[
+  {"id":"A","days":1,"startDate":"2027-03-15","travelers":1,"budget":"50만 원 이하","interests":["맛집"],"onsenIncluded":false,"humanSplit":["맛집"]},
+  {"id":"B","days":3,"startDate":"2027-03-15","travelers":2,"budget":"50~80만 원","interests":["맛집","쇼핑"],"onsenIncluded":false,"humanSplit":["맛집","쇼핑","카페"]},
+  {"id":"C","days":5,"startDate":"2027-03-15","travelers":2,"budget":"80~120만 원","interests":["맛집","관광명소","쇼핑","야경"],"onsenIncluded":true,"humanSplit":["맛집","관광","쇼핑","야경","온천"]}
+]

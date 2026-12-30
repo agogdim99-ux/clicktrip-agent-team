@@ -1,0 +1,159 @@
+{
+  "request": {
+    "days": 3,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "50~80만 원",
+    "interests": [
+      "맛집",
+      "쇼핑"
+    ],
+    "onsenIncluded": false
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "1일차: 텐진 쇼핑과 저녁 모츠나베 코스",
+      "stops": [
+        {
+          "name": "텐진 지하상가",
+          "lat": 33.5900773,
+          "lng": 130.3994748,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "19세기 유럽풍 디자인의 쾌적한 지하 쇼핑 거리로 다양한 패션과 잡화 상점이 밀집해 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "14:00",
+          "end": "16:30",
+          "in_candidates": true
+        },
+        {
+          "name": "원조 모츠나베 라쿠텐치 텐진본점",
+          "lat": 33.5916204,
+          "lng": 130.402336,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "텐진 지역의 대표적인 모츠나베 맛집으로 깊고 진한 국물의 곱창전골을 즐기기 좋습니다.",
+          "source_url": "https://sangseek.com/places/fukuoka/%EC%9B%90%EC%A1%B0%20%EB%AA%A8%EC%B8%A0%EB%82%98%EB%B2%A0%20%EB%9D%BC%EC%BF%A0%ED%85%90%EC%B9%98%20%ED%85%90%EC%A7%84%EB%B3%B8%EC%A0%90/ko",
+          "role": "맛집",
+          "start": "17:30",
+          "end": "19:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 6,
+      "spent_jpy": 2500,
+      "unverified": []
+    },
+    {
+      "day": 2,
+      "title": "2일차: 효탄스시 점심, 캐널시티 쇼핑, 키와미야 저녁 코스",
+      "stops": [
+        {
+          "name": "효탄스시",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3500,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "텐진 중심가에서 신선하고 퀄리티 높은 스시를 합리적인 가격에 즐길 수 있는 노포 초밥집입니다.",
+          "source_url": "https://m.blog.naver.com/yenglog/223002922695",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "운하를 따라 펼쳐진 대형 복합 쇼핑몰로 다양한 브랜드 쇼핑과 화려한 분수 쇼를 관람할 수 있습니다.",
+          "source_url": "https://www.trvlogue.com/ko/canal-city-hakata-shopping-guide",
+          "role": "쇼핑",
+          "start": "14:30",
+          "end": "19:00",
+          "in_candidates": true
+        },
+        {
+          "name": "키와미야 하카타점",
+          "lat": 33.5918355,
+          "lng": 130.4199002,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "뜨거운 철판에 직접 구워 먹는 육즙 가득한 함바그 스테이크로 유명한 인기 맛집입니다.",
+          "source_url": "https://kr.trip.com/moments/theme/poi-kiwamiya-hakata-33316242-guides-993135",
+          "role": "맛집",
+          "start": "19:30",
+          "end": "21:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 39,
+      "spent_jpy": 6000,
+      "unverified": []
+    },
+    {
+      "day": 3,
+      "title": "3일차: 화이트 글라스 커피와 아뮤플라자 오전 쇼핑 코스",
+      "stops": [
+        {
+          "name": "WHITE GLASS COFFEE FUKUOKA",
+          "lat": 33.5888506,
+          "lng": 130.4134005,
+          "cost_jpy": 1500,
+          "opening_hours": "08:00-20:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "세련된 인테리어와 엄선된 원두로 만든 맛있는 커피를 즐길 수 있는 하카타역 인근 로스터리 카페입니다.",
+          "source_url": "https://yurutto-fukuoka.com/cafe-hakata-lunch",
+          "role": "카페·디저트",
+          "start": "09:00",
+          "end": "10:30",
+          "in_candidates": true
+        },
+        {
+          "name": "아뮤플라자 하카타",
+          "lat": 33.5898031,
+          "lng": 130.4198413,
+          "cost_jpy": 0,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "",
+          "reservation_needed": false,
+          "reason": "하카타역과 직결된 대형 쇼핑몰로 트렌디한 패션 브랜드와 기념품 숍을 여유롭게 둘러볼 수 있습니다.",
+          "source_url": "https://www.hakataman.com/blog/list/codeNo/1104/categoryNo/1001",
+          "role": "쇼핑",
+          "start": "10:45",
+          "end": "11:50",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 12,
+      "spent_jpy": 1500,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [],
+      "candidates_found": 7,
+      "candidates_valid": 7
+    }
+  ],
+  "tokens": 94018,
+  "searches": 9,
+  "coord_lookups": 14,
+  "error": "",
+  "total_seconds": 66.8
+}

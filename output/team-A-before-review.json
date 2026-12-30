@@ -1,0 +1,200 @@
+{
+  "request": {
+    "days": 1,
+    "startDate": "2027-03-15",
+    "travelers": 1,
+    "budget": "50만 원 이하",
+    "interests": [
+      "맛집"
+    ],
+    "onsenIncluded": false
+  },
+  "tasks": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 맞게 맛집 후보를 6곳 찾아주세요."
+    }
+  ],
+  "results": [
+    {
+      "role": "맛집",
+      "instruction": "1일 여행에 맞게 맛집 후보를 6곳 찾아주세요.",
+      "started": 1798607213.835037,
+      "candidates": [
+        {
+          "name": "텐진 호르몬 하카타점",
+          "lat": 33.5902,
+          "lng": 130.4206,
+          "cost_jpy": 2000,
+          "opening_hours": "10:00-22:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역 지하에 위치해 접근성이 좋고, 철판 앞에서 바로 구워주는 고소하고 맛있는 호르몬 철판구이를 즐길 수 있습니다.",
+          "source_url": "https://flor04.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%95%98%EC%。카타역-맛집-텐진호르몬-하카타점-남편과-함께한-가성비-데이트"
+        },
+        {
+          "name": "하카타 모츠나베 야마나카 오하시 본점",
+          "lat": 33.5684,
+          "lng": 130.4291,
+          "cost_jpy": 5000,
+          "opening_hours": "16:00-22:00",
+          "closed_days": "화요일",
+          "reservation_needed": true,
+          "reason": "후쿠오카 현지인들이 가장 극찬하는 진하고 깊은 맛의 모츠나베 전문 본점입니다.",
+          "source_url": "https://motsunabe-yamanaka.com/ko/honten_"
+        },
+        {
+          "name": "원조 토마토라멘과 카라멘 산미 텐진다이묘본점",
+          "lat": 33.5897,
+          "lng": 130.398,
+          "cost_jpy": 1000,
+          "opening_hours": "24시간",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "24시간 언제든 방문할 수 있으며, 이색적이고 중독성 있는 토마토 라멘을 맛볼 수 있는 곳입니다.",
+          "source_url": "https://www.youtube.com/watch?v=kUowRzjAQbM"
+        },
+        {
+          "name": "대중 호르몬 니쿠리키야 이마이즈미점",
+          "lat": 33.5878,
+          "lng": 130.3986,
+          "cost_jpy": 3500,
+          "opening_hours": "16:00-23:30",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "텐진역 인근에서 가성비 좋고 신선한 야키니쿠와 호르몬을 즐길 수 있는 인기 고깃집입니다.",
+          "source_url": "https://www.kkday.com/ko/blog/36981/asia-japan-fukuoka-tenjin-yakiniku"
+        },
+        {
+          "name": "모츠나베 타슈 하카타점",
+          "lat": 33.5892,
+          "lng": 130.4206,
+          "cost_jpy": 3000,
+          "opening_hours": "11:00-24:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역 직결 위치로 편리하며, 특제 된장 모츠나베와 다양한 사이드 메뉴를 함께 즐기기 좋습니다.",
+          "source_url": "https://note.com/gourmetta2jin/n/n1d515f303b9c?hl=ko"
+        },
+        {
+          "name": "나가하마 넘버원 하카타 데이토스점",
+          "lat": 33.5902,
+          "lng": 130.4206,
+          "cost_jpy": 1200,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "후쿠오카 대표 돈코츠 라멘을 하카타역 안에서 깔끔하고 진하게 맛볼 수 있는 곳입니다.",
+          "source_url": "https://www.google.com/local/userlists/list/y5x1NlnBQiyqpwc-p9AKtA"
+        }
+      ],
+      "not_found": "",
+      "searches": 3,
+      "coord_lookups": 6,
+      "tokens": 17916,
+      "error": "",
+      "ended": 1798607251.74827,
+      "seen_urls": [
+        "https://autoreserve.com/ko/restaurants/v1BY3Ba2eTpj92NdUpWh",
+        "https://flor04.tistory.com/entry/후쿠오카-하카타역-맛집-텐진호르몬-하카타점-남편과-함께한-가성비-데이트",
+        "https://kr.savorjapan.com/contents/discover-oishii-japan/15-recommended-restaurants-where-you-can-try-specialties-of-fukuoka",
+        "https://kr.savorjapan.com/contents/discover-oishii-japan/taste-authentic-fukuoka-motsunabe-hot-pot-and-popular-a-la-carte-dishes",
+        "https://m.blog.naver.com/beargobear/221397845205",
+        "https://m.blog.naver.com/unicar02/223659315213",
+        "https://motsunabe-yamanaka.com/ko/honten_",
+        "https://note.com/gourmetta2jin/n/n1d515f303b9c?hl=ko",
+        "https://whatever-kim.tistory.com/381",
+        "https://woubn.tistory.com/6",
+        "https://woubn.tistory.com/m/6",
+        "https://www.facebook.com/61580469598799/posts/%EC%A0%80%EC%9E%A5%ED%95%B4%EB%91%90%EA%B3%A0-%EC%97%AC%ED%96%89-%EB%95%8C-%EA%BA%BC%EB%82%B4%EB%B3%B4%EC%84%B8%EC%9A%94-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%98%84%EC%A7%80-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%B6%94%EC%B2%9C%EF%B8%8F%EC%B0%90-%EB%A7%9B%EC%A7%91-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%92%89%EB%8B%88%EB%8B%A4-%EB%AA%A8%EC%B8%A0%EB%82%98%EB%B2%A0-top-%EC%95%BC%EB%A7%88%EB%82%98%EC%B9%B4-%ED%95%98%EC%B9%B4%ED%83%80%EC%A0%90-%EA%B3%A0%EA%B8%89%EC%8A%A4%EB%9F%BD%EA%B3%A0-%EA%B9%8A%EC%9D%80-%EA%B5%AD%EB%AC%BC-%EC%9D%B4%EC%B9%98%ED%9B%84%EC%A7%80/122142555969015653",
+        "https://www.google.com/local/userlists/list/y5x1NlnBQiyqpwc-p9AKtA",
+        "https://www.instagram.com/reel/C6oFFszSZbw",
+        "https://www.kkday.com/ko/blog/36981/asia-japan-fukuoka-tenjin-yakiniku",
+        "https://www.tiktok.com/@lee__veley/video/7516823152777776404",
+        "https://www.youtube.com/watch?v=dVtN2PtxY5c",
+        "https://www.youtube.com/watch?v=kUowRzjAQbM"
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "후쿠오카 맛집 탐방",
+      "stops": [
+        {
+          "name": "모츠나베 타슈 하카타점",
+          "lat": 33.5892,
+          "lng": 130.4206,
+          "cost_jpy": 3000,
+          "opening_hours": "11:00-24:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역 직결 위치로 편리하며, 특제 된장 모츠나베와 다양한 사이드 메뉴를 함께 즐기기 좋습니다.",
+          "source_url": "https://note.com/gourmetta2jin/n/n1d515f303b9c?hl=ko",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "텐진 호르몬 하카타점",
+          "lat": 33.5902,
+          "lng": 130.4206,
+          "cost_jpy": 2000,
+          "opening_hours": "10:00-22:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역 지하에 위치해 접근성이 좋고, 철판 앞에서 바로 구워주는 고소하고 맛있는 호르몬 철판구이를 즐길 수 있습니다.",
+          "source_url": "https://flor04.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%95%98%EC%。카타역-맛집-텐진호르몬-하카타점-남편과-함께한-가성비-데이트",
+          "role": "맛집",
+          "start": "14:00",
+          "end": "15:30",
+          "in_candidates": true
+        },
+        {
+          "name": "나가하마 넘버원 하카타 데이토스점",
+          "lat": 33.5902,
+          "lng": 130.4206,
+          "cost_jpy": 1200,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "후쿠오카 대표 돈코츠 라멘을 하카타역 안에서 깔끔하고 진하게 맛볼 수 있는 곳입니다.",
+          "source_url": "https://www.google.com/local/userlists/list/y5x1NlnBQiyqpwc-p9AKtA",
+          "role": "맛집",
+          "start": "16:00",
+          "end": "17:00",
+          "in_candidates": true
+        },
+        {
+          "name": "하카타 모츠나베 야마나카 오하시 본점",
+          "lat": 33.5684,
+          "lng": 130.4291,
+          "cost_jpy": 5000,
+          "opening_hours": "16:00-22:00",
+          "closed_days": "화요일",
+          "reservation_needed": true,
+          "reason": "후쿠오카 현지인들이 가장 극찬하는 진하고 깊은 맛의 모츠나베 전문 본점입니다.",
+          "source_url": "https://motsunabe-yamanaka.com/ko/honten_",
+          "role": "맛집",
+          "start": "18:00",
+          "end": "20:00",
+          "in_candidates": true
+        }
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "node": "plan",
+      "tokens": 257,
+      "seconds": 6.0
+    },
+    {
+      "node": "synthesize",
+      "tokens": 1522,
+      "seconds": 1.3
+    }
+  ],
+  "total_seconds": 49.2
+}

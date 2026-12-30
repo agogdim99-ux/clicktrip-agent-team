@@ -1,0 +1,293 @@
+{
+  "request": {
+    "days": 5,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "80~120만 원",
+    "interests": [
+      "맛집",
+      "관광명소",
+      "쇼핑",
+      "야경"
+    ],
+    "onsenIncluded": true
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "1일차: 하카타 미식 및 쇼핑",
+      "stops": [
+        {
+          "name": "키와미야 함바그 하카타점",
+          "lat": 33.5918355,
+          "lng": 130.4199002,
+          "cost_jpy": 1600,
+          "opening_hours": "11:00-23:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타역 인근에서 맛있는 와규 함바그를 즐길 수 있는 최고의 맛집",
+          "source_url": "https://kr.trip.com/moments/theme/poi-kiwamiya-hakata-33316242-restaurant-993134",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:30",
+          "in_candidates": true
+        },
+        {
+          "name": "구시다신사",
+          "lat": 33.59307,
+          "lng": 130.4106837,
+          "cost_jpy": 1200,
+          "opening_hours": "04:00-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "하카타의 수호신이자 유서 깊은 전통을 자랑하는 대표 신사",
+          "source_url": "https://www.crossroadfukuoka.jp/kr/spot/12510",
+          "role": "관광",
+          "start": "14:00",
+          "end": "16:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 17,
+      "spent_jpy": 2800,
+      "unverified": [
+        "캐널시티 하카타"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "2일차: 텐진 쇼핑과 해변 야경 투어",
+      "stops": [
+        {
+          "name": "후쿠오카 타워",
+          "lat": 33.5932744,
+          "lng": 130.3514862,
+          "cost_jpy": 800,
+          "opening_hours": "09:30-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "후쿠오카 시내와 바다의 환상적인 야경을 조망할 수 있는 랜드마크",
+          "source_url": "https://southkrtraver.com/35",
+          "role": "야경",
+          "start": "19:15",
+          "end": "21:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 800,
+      "unverified": [
+        "텐진 지하상가",
+        "오호리 공원 일본정원",
+        "모모치해변"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "3일차: 유후인 온천 힐링 여행",
+      "stops": [
+        {
+          "name": "유후인역",
+          "lat": 33.2626128,
+          "lng": 131.3551264,
+          "cost_jpy": 10000,
+          "opening_hours": "08:00-18:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": true,
+          "reason": "온천과 힐링을 완벽하게 즐길 수 있는 규슈 최고의 온천 근교 여행지",
+          "source_url": "https://onchun.com/japan-yufuin-onsen-guide",
+          "role": "온천",
+          "start": "10:00",
+          "end": "12:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 10000,
+      "unverified": []
+    },
+    {
+      "day": 4,
+      "title": "4일차: 나카스 야경 및 문화 체험",
+      "stops": [],
+      "travel_minutes": 0,
+      "spent_jpy": 0,
+      "unverified": [
+        "나카스 야타이 거리"
+      ]
+    },
+    {
+      "day": 5,
+      "title": "5일차: 마지막 날 아침 산책 및 귀국",
+      "stops": [
+        {
+          "name": "후쿠오카 타워",
+          "lat": 33.5932744,
+          "lng": 130.3514862,
+          "cost_jpy": 800,
+          "opening_hours": "09:30-22:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "후쿠오카 시내와 바다의 환상적인 야경을 조망할 수 있는 랜드마크",
+          "source_url": "https://southkrtraver.com/35",
+          "role": "야경",
+          "start": "10:00",
+          "end": "11:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 800,
+      "unverified": []
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "캐널시티 하카타"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "텐진 지하상가"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "오호리 공원 일본정원"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "모모치해변"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "예산 초과",
+          "detail": "30,000엔 (상한 18,000엔)"
+        },
+        {
+          "day": 4,
+          "kind": "장소 중복",
+          "detail": "유후인역 와 유후인역"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "예산 초과",
+          "detail": "30,000엔 (상한 18,000엔)"
+        },
+        {
+          "day": 5,
+          "kind": "후보에 없는 장소",
+          "detail": "나카스 야타이 거리"
+        }
+      ],
+      "candidates_found": 9,
+      "candidates_valid": 4
+    },
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "후보에 없는 장소",
+          "detail": "캐널시티 하카타"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "텐진 지하상가"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "오호리 공원 일본정원"
+        },
+        {
+          "day": 2,
+          "kind": "후보에 없는 장소",
+          "detail": "모모치해변"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 2,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 3,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "후보에 없는 장소",
+          "detail": "나카스 야타이 거리"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "점심이 없음"
+        },
+        {
+          "day": 4,
+          "kind": "식사 누락",
+          "detail": "저녁이 없음"
+        },
+        {
+          "day": 5,
+          "kind": "장소 중복",
+          "detail": "후쿠오카 타워 와 후쿠오카 타워"
+        }
+      ],
+      "candidates_found": 9,
+      "candidates_valid": 4
+    }
+  ],
+  "tokens": 138790,
+  "searches": 10,
+  "coord_lookups": 20,
+  "error": "",
+  "total_seconds": 74.2
+}

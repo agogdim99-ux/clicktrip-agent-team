@@ -1,0 +1,593 @@
+{
+  "request": {
+    "days": 3,
+    "startDate": "2027-03-15",
+    "travelers": 2,
+    "budget": "50~80만 원",
+    "interests": [
+      "맛집",
+      "쇼핑"
+    ],
+    "onsenIncluded": false
+  },
+  "tasks": [
+    {
+      "role": "맛집",
+      "instruction": "3일 동안 방문할 맛집 후보 9곳을 찾아주세요."
+    },
+    {
+      "role": "카페·디저트",
+      "instruction": "3일 일정에 어울리는 카페 및 디저트 후보 6곳을 찾아주세요."
+    },
+    {
+      "role": "쇼핑",
+      "instruction": "예산에 맞춰 방문하기 좋은 쇼핑 장소 후보 6곳을 찾아주세요."
+    }
+  ],
+  "results": [
+    {
+      "role": "맛집",
+      "instruction": "3일 동안 방문할 맛집 후보 9곳을 찾아주세요.",
+      "started": 1798609899.401326,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "하카타 라멘 신신 텐진본점",
+          "lat": 33.5927624,
+          "lng": 130.3968928,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-03:00",
+          "closed_days": "수요일",
+          "reservation_needed": false,
+          "reason": "후쿠오카의 대표적인 인기 돈코츠 라멘 전문점으로, 깔끔하고 담백한 육수가 일품입니다.",
+          "source_url": "https://kr.trip.com/moments/detail/fukuoka-576-123495066"
+        },
+        {
+          "name": "하카타 잇소우 본점",
+          "lat": 33.5863665,
+          "lng": 130.4251099,
+          "cost_jpy": 1000,
+          "opening_hours": "11:00-24:00",
+          "closed_days": "연중무휴",
+          "reservation_needed": false,
+          "reason": "진한 거품이 특징인 '돈코츠 카푸치노' 라멘을 맛볼 수 있는 현지 필수 맛집입니다.",
+          "source_url": "https://bookodore.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%95%98%EC%B9%B4%ED%83%80-%EB%9D%Abb-%EB%A7%9B%EC%A7%91-%EC%9E%87%EC%86%8C%EC%9A%B0%E4%B8%80%EC%8F%8C-%EC%86%8C%EC%9A%B0%EC%95%BC"
+        },
+        {
+          "name": "요시즈카 우나기야",
+          "lat": 33.5925662,
+          "lng": 130.4089738,
+          "cost_jpy": 4500,
+          "opening_hours": "10:30-21:00",
+          "closed_days": "수요일",
+          "reservation_needed": false,
+          "reason": "150년 전통의 깊은 내공을 자랑하는 나카스의 명물 장어덮밥 전문점입니다.",
+          "source_url": "https://sangseek.com/places/fukuoka/%EC%9A%94%EC%8B%9C%EC%A6%88%EC%B9%B4%20%EC%9A%B0%EB%82%98%EC%AE%C0%EC%95%BC/ko"
+        },
+        {
+          "name": "모츠나베 오오야마 하카타점",
+          "lat": 33.588911,
+          "lng": 130.4196921,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-23:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "진하고 깊은 미소(된장) 국물과 부드러운 곱창이 조화로운 최고의 모츠나베 맛집입니다.",
+          "source_url": "https://www.youtube.com/watch?v=Z2n-14CZRqo"
+        },
+        {
+          "name": "키와미야 텐진점",
+          "lat": 33.586899,
+          "lng": 130.3948038,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "뜨거운 불판에 직접 구워 먹는 육즙 가득한 흑모와규 함바그로 유명한 곳입니다.",
+          "source_url": "https://zayeon2.com?p=666"
+        },
+        {
+          "name": "효탄스시 텐진",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-21:30",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "신선하고 두툼한 네타와 가성비 좋은 스시를 즐길 수 있는 텐진 대표 스시야입니다.",
+          "source_url": "https://zayeon2.com?p=666"
+        },
+        {
+          "name": "탄야 하카타",
+          "lat": 33.5904163,
+          "lng": 130.419898,
+          "cost_jpy": 1300,
+          "opening_hours": "07:00-22:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "하카타역 지하에 위치해 아침 식사로도 좋은 담백하고 고소한 우설 구이 전문점입니다.",
+          "source_url": "https://zayeon2.com?p=666"
+        },
+        {
+          "name": "하카타 모츠나베 라쿠텐치 텐진본점",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 1500,
+          "opening_hours": "17:00-23:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "산더미처럼 쌓인 부추와 진한 간장 베이스 국물이 일품인 오랜 전통의 모츠나베 맛집입니다.",
+          "source_url": "https://zayeon2.com?p=666"
+        },
+        {
+          "name": "텐진 호몬야",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 2000,
+          "opening_hours": "11:00-22:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "현지인들이 즐겨 찾는 아늑한 분위기의 텐진 지역 정통 향토 요리 전문점입니다.",
+          "source_url": "https://bombiaa.tistory.com/entry/%후쿠오카에서-꼭-가봐야-할-맛집-리스트-텐진-포함"
+        }
+      ],
+      "not_found": "라쿠텐치 및 호몬야의 정확한 위경도 좌표는 추가 검색 제한으로 생략했습니다.",
+      "searches": 4,
+      "coord_lookups": 12,
+      "tokens": 66893,
+      "error": "",
+      "ended": 1798610002.5303442,
+      "seen_urls": [
+        "https://asianbeat.com/ko/feature/fukuoka_ramen/hakata_issou.html",
+        "https://autoreserve.com/ko/restaurants/ZjLjfNGLSn6kpFisLLgH",
+        "https://blog.naver.com/PostView.naver?blogId=nau2001&logNo=224047673050",
+        "https://blog.naver.com/PostView.naver?blogId=yleedo&logNo=224424483082",
+        "https://bombiaa.tistory.com/entry/후쿠오카에서-꼭-가봐야-할-맛집-리스트-텐진-포함",
+        "https://bookodore.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%95%98%EC%B9%B4%ED%83%80-%EB%9D%BC%EB%A9%98-%EB%A7%9B%EC%A7%91-%EC%9E%87%EC%86%8C%EC%9A%B0%E4%B8%80%E5%8F%8C-%EC%86%8C%EA%B0%9C",
+        "https://ko.seeing-japan.com/912",
+        "https://kr.trip.com/moments/detail/fukuoka-576-123495066",
+        "https://kr.trip.com/moments/poi-hakata-issou-hakataekihigashi-honten-19854697",
+        "https://kr.trip.com/moments/theme/poi-hakata-issou-hakataekihigashi-honten-19854697-guides-993135",
+        "https://kr.trip.com/moments/theme/poi-hakata-issou-hakataekihigashi-honten-19854697-restaurant-993134",
+        "https://m.blog.naver.com/kyoonsun7/223762893092",
+        "https://m.blog.naver.com/wjstkdgussla/224112355687",
+        "https://m.blog.naver.com/wjstkdgussla/224508749296",
+        "https://pingclab.com/place/shinshin-ramen-tenjin.html",
+        "https://possing.tistory.com/277",
+        "https://sangseek.com/places/fukuoka/%EC%9A%94%EC%8B%9C%EC%A6%88%EC%B9%B4%20%EC%9A%B0%EB%82%98%EA%B8%B0%EC%95%BC/ko",
+        "https://trendsmoa.tistory.com/entry/fukuoka-top-10-spots-and-food-2026",
+        "https://www.hakataman.com/blog/list/codeNo/1054/tag/H4sIAAAAAAACA3s7dcabnVveNje8Xj77zfKJAPFshGoPAAAA",
+        "https://www.instagram.com/popular/%E1%84%89%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%AB%E1%84%85%E1%85%A1%E1%84%86%E1%85%A6%E1%86%AB-%E1%84%90%E1%85%A6%E1%86%AB%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%87%E1%85%A9%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%B7",
+        "https://www.instagram.com/reel/DEjpIwIyhE-?hl=ko",
+        "https://www.instagram.com/reel/DV45x7DkyHt",
+        "https://www.youtube.com/watch?v=Z2n-14CZRqo",
+        "https://zayeon2.com?p=666"
+      ]
+    },
+    {
+      "role": "카페·디저트",
+      "instruction": "3일 일정에 어울리는 카페 및 디저트 후보 6곳을 찾아주세요.",
+      "started": 1798609899.4143972,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "REC Coffee (하카타점)",
+          "lat": 33.5889496,
+          "lng": 130.4194512,
+          "cost_jpy": 800,
+          "opening_hours": "10:00-23:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역 인근에서 최고 수준의 스페셜티 커피와 라떼를 즐길 수 있는 로스터리 카페입니다. 쇼핑 전후 휴식하기 좋습니다.",
+          "source_url": "https://nihtrip.com/fukuoka-best-hakata-cafe-sweets-dessert-guide-2025"
+        },
+        {
+          "name": "FUK Coffee",
+          "lat": 33.5908233,
+          "lng": 130.4127936,
+          "cost_jpy": 800,
+          "opening_hours": "08:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "여행 감성을 자극하는 공항 콘셉트의 트렌디한 카페로, 귀여운 푸딩과 시그니처 음료가 인기 만점입니다.",
+          "source_url": "https://triple.guide/trips/lounge/itineraries/1611c5b0-40c9-48b5-a026-68d865d0bcfc"
+        },
+        {
+          "name": "이토킹 텐진점 (ITOKING)",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 1200,
+          "opening_hours": "11:30-20:00",
+          "closed_days": "둘째 주 화요일",
+          "reservation_needed": false,
+          "reason": "후쿠오카 명물 아마오우 딸기를 활용한 다양한 디저트와 도라킹을 맛볼 수 있는 필수 디저트 맛집입니다.",
+          "source_url": "https://www.itoking.jp/lang/ko/info.html"
+        },
+        {
+          "name": "코히샤노다 다이묘 본점",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 900,
+          "opening_hours": "09:00-19:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "1966년부터 이어져 온 클래식한 분위기의 노포 카페로, 진한 커피와 전통 커피 푸딩이 매력적입니다.",
+          "source_url": "https://ilsangkirok19.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%85%90%EC%A7%84%EC%B9%B4%ED%8E%98%EC%B6%94%EC%B2%9C-%EC%BD%94%ED%9E%88%EC%83%A4%EB%85%B8%EB%8B%A4-%EB%A9%94%EB%89%B4-%EB%94%94%EC%90%80%ED%8A%B8-%EC%BB%A4%ED%94%BC%ED%91%B8%EB%94%A9"
+        },
+        {
+          "name": "TOFFEE park",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 1000,
+          "opening_hours": "10:00-22:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "나카스 강변을 바라보며 두유 기반의 시그니처 음료와 가벼운 디저트를 즐길 수 있는 감성 카페입니다.",
+          "source_url": "https://www.youtube.com/watch?v=WtISOFLYL70"
+        },
+        {
+          "name": "Gold Flog",
+          "lat": 0.0,
+          "lng": 0.0,
+          "cost_jpy": 900,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "스미요시 신사 근처에 위치한 아늑하고 개성 있는 로컬 카페로, 부드러운 치즈케이크와 라떼가 훌륭합니다.",
+          "source_url": "https://m.blog.naver.com/rockbeertravel/223248561738"
+        }
+      ],
+      "not_found": "일부 장소의 위경도 좌표는 OpenStreetMap 검색 결과가 불완전하여 비워두었습니다.",
+      "searches": 3,
+      "coord_lookups": 11,
+      "tokens": 39682,
+      "error": "",
+      "ended": 1798610013.8541534,
+      "seen_urls": [
+        "https://blog.naver.com/laputaa/224253546966?viewType=pc",
+        "https://ilsangkirok19.tistory.com/entry/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%ED%85%90%EC%A7%84%EC%B9%B4%ED%8E%98%EC%B6%94%EC%B2%9C-%EC%BD%94%ED%9E%88%EC%83%A4%EB%85%B8%EB%8B%A4-%EB%A9%94%EB%89%B4-%EB%94%94%EC%A0%80%ED%8A%B8-%EC%BB%A4%ED%94%BC%ED%91%B8%EB%94%A9",
+        "https://kibokdiary.com/entry/후쿠오카-2박3일-여행-일정-맛집-온천코스",
+        "https://kr.trip.com/moments/detail/fukuoka-576-144914156",
+        "https://m.blog.naver.com/effy0424/224265150548?rvid=4F817163C5DF51A607C4079B596A503D28BD&targetKeyword=%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%ED%85%90%EC%A7%84%EC%B9%B4%ED%8E%98",
+        "https://m.blog.naver.com/nau2001/221474770079",
+        "https://m.blog.naver.com/nero2931/222990903280",
+        "https://m.blog.naver.com/rockbeertravel/223248561738",
+        "https://m.blog.naver.com/wkwmd81/223804946386",
+        "https://nihtrip.com/fukuoka-best-hakata-cafe-sweets-dessert-guide-2025",
+        "https://triple.guide/trips/lounge/itineraries/1611c5b0-40c9-48b5-a026-68d865d0bcfc",
+        "https://www.instagram.com/popular/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-4%EB%B0%955%EC%9D%BC-%EC%BD%94%EC%8A%A4",
+        "https://www.instagram.com/reel/DdTqRgiP9Wb",
+        "https://www.itoking.jp/lang/ko/info.html",
+        "https://www.tiktok.com/@hiksoo/video/7425748688510717192",
+        "https://www.travelx.co.kr/places/ChIJZWXfT4WRQTURYp_S3H1XNgA",
+        "https://www.youtube.com/watch?v=WtISOFLYL70"
+      ]
+    },
+    {
+      "role": "쇼핑",
+      "instruction": "예산에 맞춰 방문하기 좋은 쇼핑 장소 후보 6곳을 찾아주세요.",
+      "started": 1798609899.4271111,
+      "round": 1,
+      "feedback": "",
+      "candidates": [
+        {
+          "name": "JR 하카타 시티 (아뮤 플라자 / 한큐 백화점)",
+          "lat": 33.5895057,
+          "lng": 130.4203666,
+          "cost_jpy": 10000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역과 바로 연결되어 쇼핑과 기념품 구매를 한 번에 해결하기 좋은 대형 복합 쇼핑몰입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 8000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "다양한 패션 브랜드와 캐릭터숍, 분수 쇼를 함께 즐길 수 있는 후쿠오카 대표 복합 쇼핑몰입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "텐진 지하상가",
+          "lat": 33.5900773,
+          "lng": 130.3994748,
+          "cost_jpy": 5000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "유럽풍 인테리어 속에서 의류, 잡화, 뷰티 제품 등을 날씨 영향 없이 쾌적하게 쇼핑할 수 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "돈키호테 텐진 본점",
+          "lat": 33.5863741,
+          "lng": 130.3979888,
+          "cost_jpy": 15000,
+          "opening_hours": "24시간 영업",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "여행 필수 코스인 드럭스토어 제품, 간식, 기념품을 면세 혜택과 함께 합리적으로 대량 구매하기 좋습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "다이마루 후쿠오카 텐진점",
+          "lat": 33.5885827,
+          "lng": 130.4010757,
+          "cost_jpy": 12000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "유명 해외 명품부터 트렌디한 패션 브랜드, 지하 식품관까지 알차게 갖춰진 백화점입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        },
+        {
+          "name": "후쿠오카 파르코",
+          "lat": 33.5907958,
+          "lng": 130.3986074,
+          "cost_jpy": 10000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "트렌디한 청년층 패션 브랜드, 애니메이션 굿즈 숍(파르코 팩토리 등)이 입점해 있어 볼거리가 풍부합니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide"
+        }
+      ],
+      "not_found": "",
+      "searches": 1,
+      "coord_lookups": 7,
+      "tokens": 11913,
+      "error": "",
+      "ended": 1798609960.0727093,
+      "seen_urls": [
+        "https://conitravel.com/fukuoka-city-attractions-1day-walking-itinerary",
+        "https://cucuoka.com/travel/fukuoka-shopping-guide",
+        "https://kibokdiary.com/entry/후쿠오카-2박3일-여행-일정-맛집-온천코스",
+        "https://m.blog.naver.com/kwho7785/222940700661",
+        "https://m.blog.naver.com/ms_marple/223411000533",
+        "https://matcha-jp.com/ko/1339"
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "첫날 하카타 도착 및 텐진 탐방",
+      "stops": [
+        {
+          "name": "탄야 하카타",
+          "lat": 33.5904163,
+          "lng": 130.419898,
+          "cost_jpy": 1300,
+          "opening_hours": "07:00-22:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "하카타역 지하에 위치해 아침 식사로도 좋은 담백하고 고소한 우설 구이 전문점입니다.",
+          "source_url": "https://zayeon2.com?p=666",
+          "role": "맛집",
+          "start": "12:00",
+          "end": "13:00",
+          "in_candidates": true
+        },
+        {
+          "name": "JR 하카타 시티 (아뮤 플라자 / 한큐 백화점)",
+          "lat": 33.5895057,
+          "lng": 130.4203666,
+          "cost_jpy": 10000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "하카타역과 바로 연결되어 쇼핑과 기념품 구매를 한 번에 해결하기 좋은 대형 복합 쇼핑몰입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "13:30",
+          "end": "15:30",
+          "in_candidates": true
+        },
+        {
+          "name": "모츠나베 오오야마 하카타점",
+          "lat": 33.588911,
+          "lng": 130.4196921,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-23:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "진하고 깊은 미소(된장) 국물과 부드러운 곱창이 조화로운 최고의 모츠나베 맛집입니다.",
+          "source_url": "https://www.youtube.com/watch?v=Z2n-14CZRqo",
+          "role": "맛집",
+          "start": "18:00",
+          "end": "19:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 4,
+      "spent_jpy": 3800,
+      "unverified": []
+    },
+    {
+      "day": 2,
+      "title": "텐진 맛집과 쇼핑 투어",
+      "stops": [
+        {
+          "name": "키와미야 텐진점",
+          "lat": 33.586899,
+          "lng": 130.3948038,
+          "cost_jpy": 2500,
+          "opening_hours": "11:00-21:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "뜨거운 불판에 직접 구워 먹는 육즙 가득한 흑모와규 함바그로 유명한 곳입니다.",
+          "source_url": "https://zayeon2.com?p=666",
+          "role": "맛집",
+          "start": "11:30",
+          "end": "12:30",
+          "in_candidates": true
+        },
+        {
+          "name": "FUK Coffee",
+          "lat": 33.5908233,
+          "lng": 130.4127936,
+          "cost_jpy": 800,
+          "opening_hours": "08:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "여행 감성을 자극하는 공항 콘셉트의 트렌디한 카페로, 귀여운 푸딩과 시그니처 음료가 인기 만점입니다.",
+          "source_url": "https://triple.guide/trips/lounge/itineraries/1611c5b0-40c9-48b5-a026-68d865d0bcfc",
+          "role": "카페·디저트",
+          "start": "13:00",
+          "end": "14:00",
+          "in_candidates": true
+        },
+        {
+          "name": "캐널시티 하카타",
+          "lat": 33.5896715,
+          "lng": 130.411141,
+          "cost_jpy": 8000,
+          "opening_hours": "10:00-21:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "다양한 패션 브랜드와 캐릭터숍, 분수 쇼를 함께 즐길 수 있는 후쿠오카 대표 복합 쇼핑몰입니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "14:15",
+          "end": "16:15",
+          "in_candidates": true
+        },
+        {
+          "name": "텐진 지하상가",
+          "lat": 33.5900773,
+          "lng": 130.3994748,
+          "cost_jpy": 5000,
+          "opening_hours": "10:00-20:00",
+          "closed_days": "없음",
+          "reservation_needed": false,
+          "reason": "유럽풍 인테리어 속에서 의류, 잡화, 뷰티 제품 등을 날씨 영향 없이 쾌적하게 쇼핑할 수 있습니다.",
+          "source_url": "https://cucuoka.com/travel/fukuoka-shopping-guide",
+          "role": "쇼핑",
+          "start": "16:30",
+          "end": "18:30",
+          "in_candidates": true
+        },
+        {
+          "name": "하카타 모츠나베 라쿠텐치 텐진본점",
+          "lat": null,
+          "lng": null,
+          "cost_jpy": 1500,
+          "opening_hours": "17:00-23:00",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "산더미처럼 쌓인 부추와 진한 간장 베이스 국물이 일품인 오랜 전통의 모츠나베 맛집입니다.",
+          "source_url": "https://zayeon2.com?p=666",
+          "role": "맛집",
+          "start": "19:00",
+          "end": "20:30",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 42,
+      "spent_jpy": 4800,
+      "unverified": [
+        "하카타 모츠나베 라쿠텐치 텐진본점"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "마지막 날 아침 식사와 기념품 쇼핑",
+      "stops": [
+        {
+          "name": "효탄스시 텐진",
+          "lat": 33.589626,
+          "lng": 130.3987391,
+          "cost_jpy": 3000,
+          "opening_hours": "11:30-21:30",
+          "closed_days": "무휴",
+          "reservation_needed": false,
+          "reason": "신선하고 두툼한 네타와 가성비 좋은 스시를 즐길 수 있는 텐진 대표 스시야입니다.",
+          "source_url": "https://zayeon2.com?p=666",
+          "role": "맛집",
+          "start": "11:30",
+          "end": "12:00",
+          "in_candidates": true
+        }
+      ],
+      "travel_minutes": 0,
+      "spent_jpy": 3000,
+      "unverified": []
+    }
+  ],
+  "calls": [
+    {
+      "node": "plan",
+      "tokens": 348,
+      "seconds": 6.3
+    },
+    {
+      "node": "synthesize",
+      "tokens": 3537,
+      "seconds": 2.6
+    },
+    {
+      "node": "synthesize",
+      "tokens": 5378,
+      "seconds": 5.6
+    }
+  ],
+  "reviews": [
+    {
+      "issues": [
+        {
+          "day": 1,
+          "kind": "장소 중복",
+          "detail": "모츠나베 오오야마 하카타점 와 REC Coffee (하카타점)"
+        },
+        {
+          "day": 3,
+          "kind": "휴무일",
+          "detail": "하카타 라멘 신신 텐진본점: 수요일 휴무"
+        }
+      ],
+      "redo_workers": {},
+      "redo_synthesize": true,
+      "rejected": {
+        "맛집": [
+          "요시즈카 우나기야",
+          "텐진 호몬야",
+          "하카타 잇소우 본점"
+        ],
+        "카페·디저트": [
+          "코히샤노다 다이묘 본점"
+        ]
+      }
+    },
+    {
+      "issues": [],
+      "redo_workers": {},
+      "redo_synthesize": false,
+      "rejected": {
+        "맛집": [
+          "요시즈카 우나기야",
+          "텐진 호몬야",
+          "하카타 잇소우 본점"
+        ],
+        "카페·디저트": [
+          "코히샤노다 다이묘 본점"
+        ]
+      }
+    }
+  ],
+  "redone": [],
+  "synth_retries": 1,
+  "feedback": "",
+  "next_step": {},
+  "total_seconds": 129.8,
+  "tokens": 127751,
+  "searches": 8,
+  "coord_lookups": 30,
+  "error": ""
+}
