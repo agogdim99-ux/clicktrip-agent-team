@@ -2,7 +2,7 @@
 
 보고서: [REPORT.md](REPORT.md)
 
-배포 주소: https://clicktrip-agent-team.vercel.app (배포판은 3일 일정까지)
+배포 주소: https://clicktrip-agent-team.vercel.app (4~5일 일정은 시간이 오래 걸려 끊길 수 있음)
 
 ## 실행 방법 (Windows PowerShell)
 

@@ -28,6 +28,9 @@ load_dotenv(ROOT / ".env")
 
 SEARCH_LIMIT = 4
 COORDS_LIMIT = 12
+# 4일 이상은 배포 서버의 300초 제한에 맞추려고 검색을 줄이고 다시 맡기지 않는다
+LONG_TRIP_DAYS = 4
+LONG_SEARCH_LIMIT, LONG_COORDS_LIMIT = 2, 8
 MAX_WORKERS = 6
 MAX_CANDIDATES = 12
 MAX_SYNTH_RETRIES = 1
@@ -124,7 +127,7 @@ def build_graph(models: dict | None = None, tool_factory=make_tools):
 다른 담당: {', '.join(payload['others']) or '없음'} (그 분야는 찾지 마세요)
 
 규칙:
-- web_search 는 {SEARCH_LIMIT}번까지입니다. 한 번에 여러 곳을 확인할 수 있게 검색어를 쓰세요.
+- web_search 는 {LONG_SEARCH_LIMIT if request['days'] >= LONG_TRIP_DAYS else SEARCH_LIMIT}번까지입니다. 한 번에 여러 곳을 확인할 수 있게 검색어를 쓰세요.
 - 좌표는 find_coords 로 확인하고, 못 찾으면 비워 두세요. 지어내지 마세요.
 - source_url 은 검색 결과에 실제로 나온 주소만 씁니다.
 - 영업시간과 휴무일은 확인한 것만 적습니다.
@@ -136,8 +139,8 @@ def build_graph(models: dict | None = None, tool_factory=make_tools):
                 models["worker"],
                 tools=tool_factory(seen_urls),
                 middleware=[
-                    ToolCallLimitMiddleware(tool_name="web_search", run_limit=SEARCH_LIMIT, exit_behavior="continue"),
-                    ToolCallLimitMiddleware(tool_name="find_coords", run_limit=COORDS_LIMIT, exit_behavior="continue"),
+                    ToolCallLimitMiddleware(tool_name="web_search", run_limit=LONG_SEARCH_LIMIT if request["days"] >= LONG_TRIP_DAYS else SEARCH_LIMIT, exit_behavior="continue"),
+                    ToolCallLimitMiddleware(tool_name="find_coords", run_limit=LONG_COORDS_LIMIT if request["days"] >= LONG_TRIP_DAYS else COORDS_LIMIT, exit_behavior="continue"),
                 ],
                 response_format=ToolStrategy(WorkerOutput),
             )
@@ -201,6 +204,8 @@ def build_graph(models: dict | None = None, tool_factory=make_tools):
         roles = {r: why for r, why in roles_to_redo(request, issues, candidates, rejected).items()
                  if r not in redone and any(t["role"] == r for t in state["tasks"])}
         retries = state.get("synth_retries", 0)
+        if request["days"] >= LONG_TRIP_DAYS:
+            roles, retries = {}, MAX_SYNTH_RETRIES
         entry = {"issues": issues, "redo_workers": roles, "redo_synthesize": False,
                  "rejected": {r: sorted(n) for r, n in rejected.items()}}
         update = {"reviews": [entry], "itinerary": itinerary, "next_step": {},

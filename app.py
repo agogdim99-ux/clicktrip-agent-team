@@ -21,8 +21,8 @@ ROOT = Path(__file__).parent
 CATEGORY = {"맛집": "food", "카페·디저트": "cafe", "관광": "tourism", "쇼핑": "shopping", "야경": "tourism", "온천": "onsen"}
 PER_IP_PER_HOUR = int(os.getenv("PER_IP_PER_HOUR", "3"))
 PER_DAY = int(os.getenv("PER_DAY", "30"))
-# 배포 환경은 한 요청이 300초를 넘기면 끊겨서 긴 일정을 막아 둔다
-MAX_TRIP_DAYS = int(os.getenv("MAX_TRIP_DAYS", "3" if os.getenv("VERCEL") else "5"))
+# 배포 환경은 한 요청이 300초를 넘기면 끊겨서 4~5일 일정은 실패할 수 있다
+MAX_TRIP_DAYS = int(os.getenv("MAX_TRIP_DAYS", "5"))
 
 app = FastAPI()
 app.add_middleware(CORSMiddleware, allow_origins=os.getenv("ALLOWED_ORIGINS", "http://localhost:3210").split(","),
