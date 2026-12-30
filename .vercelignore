@@ -1,0 +1,10 @@
+/.venv
+.env*
+/.claude
+/output
+/tests
+/data
+/docs
+*.py
+/requirements.txt
+__pycache__

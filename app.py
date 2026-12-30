@@ -21,6 +21,8 @@ ROOT = Path(__file__).parent
 CATEGORY = {"맛집": "food", "카페·디저트": "cafe", "관광": "tourism", "쇼핑": "shopping", "야경": "tourism", "온천": "onsen"}
 PER_IP_PER_HOUR = int(os.getenv("PER_IP_PER_HOUR", "3"))
 PER_DAY = int(os.getenv("PER_DAY", "30"))
+# 배포 환경은 한 요청이 300초를 넘기면 끊겨서 긴 일정을 막아 둔다
+MAX_TRIP_DAYS = int(os.getenv("MAX_TRIP_DAYS", "3" if os.getenv("VERCEL") else "5"))
 
 app = FastAPI()
 app.add_middleware(CORSMiddleware, allow_origins=os.getenv("ALLOWED_ORIGINS", "http://localhost:3210").split(","),
@@ -90,6 +92,8 @@ def events(node: str, update: dict):
 
 @app.post("/plan")
 def plan(trip: TripRequest, request: Request):
+    if trip.days > MAX_TRIP_DAYS:
+        raise HTTPException(400, f"지금은 {MAX_TRIP_DAYS}일 일정까지만 만들 수 있어요. 일수를 줄여 주세요.")
     limit_use((request.headers.get("x-forwarded-for") or request.client.host).split(",")[0])
 
     def stream():

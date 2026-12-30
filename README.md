@@ -2,6 +2,8 @@
 
 보고서: [REPORT.md](REPORT.md)
 
+배포 주소: https://clicktrip-agent-team.vercel.app (배포판은 3일 일정까지)
+
 ## 실행 방법 (Windows PowerShell)
 
 `.env.example`을 참고해 `.env` 파일에 `GEMINI_API_KEY`, `TAVILY_API_KEY`를 넣는다.
