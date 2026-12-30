@@ -306,7 +306,7 @@ export function Planner({ survey, onResetSurvey }: PlannerProps) {
     <div data-screen="planner" className="flex min-h-screen flex-col" style={{ background: P.bg, color: P.ink, fontFamily: "'Pretendard Variable', Pretendard, 'Noto Sans KR', system-ui, sans-serif" }}>
 
       {/* ── 헤더 ── */}
-      <header className="sticky top-0 z-30 mx-auto w-full max-w-[430px] px-4 pb-2 pt-4" style={{ background: P.bg }}>
+      <header className="sticky top-0 z-30 mx-auto w-full max-w-[430px] lg:max-w-[1080px] px-4 pb-2 pt-4" style={{ background: P.bg }}>
         <div className="flex items-center justify-between gap-2" style={{ borderBottom: `1px solid ${P.border}` }}>
           <div className="pb-2">
             <p className="text-[22px] font-extrabold tracking-tight">ClickTrip <span style={{ color: "#FFAB93" }}>✿</span></p>
@@ -403,7 +403,7 @@ export function Planner({ survey, onResetSurvey }: PlannerProps) {
       )}
 
       {/* ── 메인 ── */}
-      <main className="mx-auto w-full max-w-[430px] flex-1 px-4 pb-32">
+      <main className={`mx-auto w-full max-w-[430px] flex-1 px-4 pb-32 ${!loading && currentDayPlan ? "lg:max-w-[1080px]" : "lg:max-w-[600px]"}`}>
         <div>
             {!loading && currentDayPlan && <ResultHead />}
 
@@ -465,9 +465,13 @@ export function Planner({ survey, onResetSurvey }: PlannerProps) {
                   </div>
                 )}
 
+                <div className="lg:grid lg:grid-cols-2 lg:items-start lg:gap-6">
+                <div className="min-w-0">
                 <RouteCard names={currentDayPlan.places.map((p) => p.name)} map={<FukuokaMap pins={pins} day={day} />} />
                 {team && <Findings team={team} />}
                 <DayBento day={day} plan={currentDayPlan} />
+                </div>
+                <div className="min-w-0">
                 {team && (
                   <details className="mt-3 rounded-[24px] bg-white p-3 shadow-sm">
                     <summary className="cursor-pointer text-[13px] font-bold">담당냥들이 일한 기록 자세히 보기</summary>
@@ -680,6 +684,8 @@ export function Planner({ survey, onResetSurvey }: PlannerProps) {
                       )}
                     </div>
                   )}
+                </div>
+                </div>
                 </div>
               </div>
             )}
