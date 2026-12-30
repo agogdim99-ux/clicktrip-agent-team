@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { HeroArt } from "@/components/guide/art";
 
 export type SurveyData = {
   days: number;
@@ -13,15 +14,15 @@ export type SurveyData = {
 };
 
 const T = {
-  bg: "#F5F2EC",
+  bg: "#FFFBF6",
   surface: "#FFFFFF",
-  ink: "#252A2D",
-  sub: "#676B6D",
-  mute: "#9A9C9E",
-  border: "#DED9D1",
-  navy: "#243746",
-  navyHover: "#1B2B37",
-  selected: "#E9EEF1",
+  ink: "#3E3835",
+  sub: "#857A73",
+  mute: "#B3A79F",
+  border: "#F3E7DC",
+  navy: "#B85C45",
+  navyHover: "#A24C37",
+  selected: "#FFF0E9",
   white: "#FFFFFF",
 } as const;
 
@@ -119,7 +120,7 @@ export function Survey({ onComplete }: { onComplete: (data: SurveyData) => void 
 
   return (
     <div className="mx-auto w-full max-w-[960px]" style={{ fontFamily: "'Pretendard Variable', Pretendard, 'Noto Sans KR', system-ui, sans-serif" }}>
-      <div className="overflow-hidden rounded-[20px] lg:flex" style={{ background: T.surface, boxShadow: "0 2px 6px rgba(36,55,70,0.05), 0 32px 70px -24px rgba(36,55,70,0.18)" }}>
+      <div className="overflow-hidden rounded-[28px] lg:flex" style={{ background: T.surface, boxShadow: "0 2px 6px rgba(160,120,90,0.05), 0 32px 70px -24px rgba(160,120,90,0.18)" }}>
 
         {/* ── 왼쪽: 선택 영역 ── */}
         <div className="flex-1 lg:max-w-[560px]">
@@ -409,9 +410,9 @@ export function Survey({ onComplete }: { onComplete: (data: SurveyData) => void 
               onClick={handleNext}
               disabled={!canNext()}
               className="h-[48px] rounded-xl px-6 text-[14px] font-semibold transition disabled:cursor-not-allowed disabled:opacity-30"
-              style={{ background: T.navy, color: T.white }}
-              onMouseEnter={(e) => { if (canNext()) e.currentTarget.style.background = T.navyHover; }}
-              onMouseLeave={(e) => { e.currentTarget.style.background = T.navy; }}
+              style={{ background: "#FFCBB8", color: T.ink }}
+              onMouseEnter={(e) => { if (canNext()) e.currentTarget.style.background = "#FFB9A2"; }}
+              onMouseLeave={(e) => { e.currentTarget.style.background = "#FFCBB8"; }}
             >
               {NEXT_LABELS[step]}
             </button>
@@ -422,15 +423,8 @@ export function Survey({ onComplete }: { onComplete: (data: SurveyData) => void 
         <div className="hidden w-[360px] shrink-0 flex-col lg:flex" style={{ background: T.bg, borderLeft: `1px solid ${T.border}` }}>
           {/* 여행 사진 */}
           <div className="relative overflow-hidden" style={{ height: 220, borderRadius: "0 20px 0 0" }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="https://images.unsplash.com/photo-1590559899731-a382839e5549?w=600&h=400&fit=crop"
-              alt="후쿠오카 풍경"
-              className="h-full w-full object-cover"
-              loading="lazy"
-            />
-            <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(36,55,70,0.5), transparent 60%)" }} />
-            <p className="absolute bottom-4 left-5 text-[18px] font-bold text-white">후쿠오카</p>
+            <div className="h-full [&>svg]:h-full"><HeroArt /></div>
+            <p className="absolute left-5 top-4 text-[18px] font-extrabold">후쿠오카</p>
           </div>
 
           {/* 나의 여행 미리보기 */}

@@ -1,30 +1,30 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 
 @theme inline {
   /* ── Oatmeal + Ink Navy + Stone ── */
-  --color-canvas: #F5F2EC;
-  --color-shell: #EDE9E1;
+  --color-canvas: #FFFBF6;
+  --color-shell: #FBF3EA;
   --color-surface: #FFFFFF;
-  --color-ink: #252A2D;
-  --color-stone: #676B6D;
-  --color-ash: #676B6D;
-  --color-mute: #9A9C9E;
-  --color-hairline: #DED9D1;
+  --color-ink: #3E3835;
+  --color-stone: #857A73;
+  --color-ash: #857A73;
+  --color-mute: #B3A79F;
+  --color-hairline: #F3E7DC;
 
-  --color-espresso: #243746;
-  --color-clay: #243746;
-  --color-clay-soft: #E9EEF1;
-  --color-brass: #243746;
-  --color-brass-soft: #E9EEF1;
-  --color-sage: #676B6D;
+  --color-espresso: #B85C45;
+  --color-clay: #B85C45;
+  --color-clay-soft: #FFF0E9;
+  --color-brass: #B85C45;
+  --color-brass-soft: #FFF0E9;
+  --color-sage: #857A73;
   --color-error: #b4432e;
 
-  --color-navy: #243746;
-  --color-navy-hover: #1B2B37;
-  --color-oatmeal: #F5F2EC;
-  --color-stone-border: #D8D1C6;
-  --color-selected-bg: #E9EEF1;
-  --color-cabin-dark: #243746;
+  --color-navy: #B85C45;
+  --color-navy-hover: #A24C37;
+  --color-oatmeal: #FFFBF6;
+  --color-stone-border: #F0DFD0;
+  --color-selected-bg: #FFF0E9;
+  --color-cabin-dark: #B85C45;
 
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
     "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
@@ -212,3 +212,18 @@ body {
     animation-delay: 0s !important;
   }
 }
+
+/* ── 다이어리 무드 ── */
+.ct-rise { animation: ct-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.ct-tape { position: absolute; top: -9px; left: 50%; width: 82px; height: 22px; transform: translateX(-50%) rotate(-4deg); background: repeating-linear-gradient(45deg, rgba(255,214,190,.85) 0 6px, rgba(255,232,214,.85) 6px 12px); }
+.ct-stamp { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: #ffe0d5; border: 1.5px solid #e58e78; color: #c9674f; font-size: 7.5px; font-weight: 900; transform: rotate(-12deg); animation: ct-stamp 0.55s cubic-bezier(0.3, 1.8, 0.5, 1); }
+@keyframes ct-up { from { opacity: 0; transform: translateY(22px); } }
+@keyframes ct-stamp { 0% { opacity: 0; transform: scale(2.2) rotate(8deg); } 55% { opacity: 1; transform: scale(0.82) rotate(-15deg); } 100% { transform: scale(1) rotate(-12deg); } }
+@media (prefers-reduced-motion: reduce) { .ct-rise, .ct-stamp { animation: none; } }
+.ct-float { animation: ct-float 3.2s ease-in-out infinite; }
+.ct-wiggle { animation: ct-wiggle 0.8s ease-in-out infinite; }
+.ct-slam { animation: ct-slam 0.7s 0.5s cubic-bezier(0.3, 1.8, 0.5, 1) backwards; }
+@keyframes ct-float { 50% { transform: translateY(-6px); } }
+@keyframes ct-wiggle { 50% { transform: rotate(-5deg); } }
+@keyframes ct-slam { from { opacity: 0; transform: scale(1.6) rotate(8deg); } }
+@media (prefers-reduced-motion: reduce) { .ct-float, .ct-wiggle, .ct-slam { animation: none; } }

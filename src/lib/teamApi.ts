@@ -9,7 +9,7 @@ export type WorkerResult = {
   feedback: string;
   started: number;
   ended: number;
-  candidates: { name: string; cost_jpy: number; source_url: string }[];
+  candidates: { name: string; cost_jpy: number; source_url: string; lat?: number | null; lng?: number | null; reason?: string }[];
   not_found: string;
   searches: number;
   coord_lookups: number;

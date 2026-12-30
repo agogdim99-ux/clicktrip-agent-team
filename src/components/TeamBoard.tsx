@@ -7,7 +7,7 @@ import type { TeamState } from "@/lib/teamApi";
 const ICON: Record<string, string> = {
   맛집: "🍜", "카페·디저트": "🍰", 관광: "⛩️", 쇼핑: "🛍️", 야경: "🌃", 온천: "♨️",
 };
-const C = { ink: "#252A2D", sub: "#676B6D", border: "#DED9D1", bg: "#F5F2EC", btn: "#243746", warn: "#B45309", bad: "#DC2626" };
+const C = { ink: "#3E3835", sub: "#857A73", border: "#F3E7DC", bg: "#FFFBF6", btn: "#B85C45", warn: "#B45309", bad: "#DC2626" };
 
 export function TeamBoard({ team }: { team: TeamState }) {
   const origin = team.results.length ? Math.min(...team.results.map((r) => r.started)) : 0;

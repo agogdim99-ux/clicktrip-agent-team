@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { CatSticker } from "@/components/guide/art";
 import { startAmbient, stopAmbient, whoosh, startBgm, stopBgm } from "@/lib/sound";
 
 /**
@@ -25,7 +26,7 @@ export function Landing({ onStart }: { onStart: () => void }) {
       className="relative flex h-[100dvh] w-full flex-col items-center justify-center overflow-hidden px-4"
       style={{
         background:
-          "radial-gradient(120% 100% at 50% 20%, #faf1e6 0%, #eeddcb 55%, #dcc6b1 100%)",
+          "radial-gradient(120% 100% at 50% 20%, #fffbf6 0%, #fff0e9 55%, #ffdfd1 100%)",
       }}
     >
       {/* 창문에서 들어오는 빛 */}
@@ -73,17 +74,19 @@ export function Landing({ onStart }: { onStart: () => void }) {
           style={{ boxShadow: "0 40px 90px -40px rgba(74,52,38,.55), 0 2px 6px rgba(74,52,38,.12)" }}
         />
 
+        <div className="pointer-events-none absolute -right-5 -top-8 rotate-6"><CatSticker /></div>
+
         {/* 사진 위에 얹히는 버튼 */}
         <button
           onClick={go}
           aria-label="여행 계획 시작하기"
-          className="group absolute bottom-6 left-1/2 inline-flex -translate-x-1/2 items-center gap-3 rounded-full bg-espresso/88 py-2.5 pl-7 pr-2.5 backdrop-blur-md transition hover:bg-espresso"
-          style={{ boxShadow: "0 16px 40px -14px rgba(42,33,28,.7)" }}
+          className="group absolute bottom-6 left-1/2 inline-flex -translate-x-1/2 items-center gap-3 rounded-full bg-[#FFCBB8] py-2.5 pl-7 pr-2.5 backdrop-blur-md transition hover:bg-[#FFB9A2]"
+          style={{ boxShadow: "0 16px 40px -14px rgba(214,130,105,.6)" }}
         >
-          <span className="font-mono text-[11px] font-bold tracking-[0.34em] text-canvas uppercase">
+          <span className="font-mono text-[11px] font-bold tracking-[0.34em] text-ink uppercase">
             travel go
           </span>
-          <span className="grid h-8 w-8 place-items-center rounded-full bg-canvas text-espresso transition-transform group-hover:translate-x-0.5">
+          <span className="grid h-8 w-8 place-items-center rounded-full bg-white text-ink transition-transform group-hover:translate-x-0.5">
             <svg
               width="13"
               height="13"

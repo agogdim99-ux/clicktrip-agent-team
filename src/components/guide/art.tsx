@@ -3,85 +3,14 @@
 const LINE = "#8A6F62";
 const line = { stroke: LINE, strokeWidth: 1.6, strokeLinecap: "round", strokeLinejoin: "round" } as const;
 
-function Cat({ x, y, s = 1, fur, patch, beret, flip = false }: { x: number; y: number; s?: number; fur: string; patch: string; beret: string; flip?: boolean }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
-      <path d="M17 28c10-2 14-10 10-16" fill="none" stroke={fur} strokeWidth="7" strokeLinecap="round" />
-      <path d="M-17 40c-2-20 6-28 17-28s19 8 17 28z" fill={fur} {...line} />
-      <ellipse cx="-8" cy="40" rx="6" ry="3.5" fill="#fff" {...line} />
-      <ellipse cx="8" cy="40" rx="6" ry="3.5" fill="#fff" {...line} />
-      <path d="M-21 -2l-2-19 15 8zM21 -2l2-19-15 8z" fill={fur} {...line} />
-      <path d="M-19 -5l-1-10 8 5zM19 -5l1-10-8 5z" fill="#FFCBB8" />
-      <ellipse cx="0" cy="3" rx="23" ry="19" fill={fur} {...line} />
-      <path d="M-20 -5q9-11 19-10-2 11-19 10z" fill={patch} />
-      <path d="M-12 2q3-3.500 6 0M6 2q3-3.500 6 0" fill="none" {...line} />
-      <path d="M-4 8q2 3 4 0 2 3 4 0" fill="none" {...line} />
-      <ellipse cx="-15" cy="9" rx="4.500" ry="2.800" fill="#FFB3A7" opacity=".75" />
-      <ellipse cx="15" cy="9" rx="4.500" ry="2.800" fill="#FFB3A7" opacity=".75" />
-      <path d="M-15 -13c-1-10 24-15 30-4 1 4-4 5-8 4q-11-3-22 0z" fill={beret} {...line} />
-      <path d="M2 -22l2-4" fill="none" {...line} />
-    </g>
-  );
-}
-
-function Pair({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Cat x={0} y={0} fur="#FFF6E6" patch="#F4E3C6" beret="#C9BFE4" />
-      <Cat x={42} y={2} fur="#F9CE92" patch="#EFB36C" beret="#B9A8D6" flip />
-      <ellipse cx="21" cy="27" rx="8" ry="4" fill="#fff" {...line} />
-    </g>
-  );
-}
-
 export function CatSticker() {
-  return (
-    <svg viewBox="-32 -34 112 84" width="108" height="81" role="img" aria-label="베레모를 쓰고 손잡은 고양이 두 마리">
-      <g style={{ filter: "drop-shadow(0 3px 5px rgba(120,90,70,.18))" }}>
-        <g stroke="#fff" strokeWidth="9" strokeLinejoin="round" fill="#fff">
-          <ellipse cx="0" cy="4" rx="24" ry="22" /><ellipse cx="42" cy="6" rx="24" ry="22" />
-          <rect x="-16" y="14" width="74" height="28" rx="14" />
-        </g>
-        <Pair x={0} y={0} />
-      </g>
-      <path d="M17 -26c4-5 9 0 4 4l-4 3-4-3c-5-4 0-9 4-4z" fill="#FFAFA0" />
-    </svg>
-  );
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src="/art/cats.webp" alt="베레모를 쓰고 손잡은 고양이 두 마리" width={118} height={92} style={{ height: "auto" }} />;
 }
-
-const petal = (x: number, y: number, r = 6, c = "#FFC9CC") => (
-  <g key={`${x}-${y}`} fill={c}>
-    {[0, 72, 144, 216, 288].map((a) => <ellipse key={a} cx={x} cy={y - r * 0.7} rx={r * 0.45} ry={r * 0.7} transform={`rotate(${a} ${x} ${y})`} />)}
-    <circle cx={x} cy={y} r={r * 0.25} fill="#FFE89E" />
-  </g>
-);
 
 export function HeroArt() {
-  return (
-    <svg viewBox="0 0 360 180" width="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="오호리 공원 호수와 후쿠오카 타워, 고양이 두 마리">
-      <rect width="360" height="180" fill="#DDEFF6" />
-      <path d="M20 42q8-14 22-6 10-12 22 0 14-2 14 10H20zM210 28q8-12 20-4 10-10 20 2 12 0 10 8h-52z" fill="#fff" opacity=".9" />
-      <g fill="#C7D9E4">
-        {[[20, 70, 18, 40], [42, 82, 22, 30], [68, 62, 16, 50], [150, 78, 20, 34], [174, 66, 14, 46], [192, 84, 24, 28]].map(([x, y, w, h]) => <rect key={x} x={x} y={y} width={w} height={h} rx="2" />)}
-      </g>
-      <g>
-        <path d="M108 112L116 28l8 84z" fill="#A9CBE0" {...line} strokeWidth="1.2" />
-        <path d="M116 28V10M112 50h8M111 68h10M110 86h12" fill="none" {...line} strokeWidth="1.2" />
-      </g>
-      <path d="M0 108q40-20 82-4t90-2q50-14 100 0t88-6v30H0z" fill="#CBDDB9" />
-      <path d="M0 118q90-10 180 0t180-4v66H0z" fill="#BFE0EA" />
-      <path d="M30 136h40M96 150h54M50 164h30M170 134h28" stroke="#fff" strokeWidth="2.500" strokeLinecap="round" />
-      <path d="M0 162q70-22 150-6t210-8v32H0z" fill="#E9E0C4" />
-
-      <path d="M340 180q-22-60-2-124M336 100l-30-24M338 82l20-22" fill="none" stroke="#B68F7E" strokeWidth="5" strokeLinecap="round" />
-      {[[300, 66], [318, 52], [336, 44], [354, 56], [344, 80], [308, 86], [326, 72], [356, 30], [286, 50]].map(([x, y]) => petal(x, y, 11))}
-      {[[258, 34], [270, 92], [232, 56]].map(([x, y]) => petal(x, y, 4))}
-      <Pair x={244} y={122} s={1.05} />
-      <g {...line} strokeWidth="1.200">
-        <path d="M309 140l6 16 6-16z" fill="#F4D3A0" /><circle cx="315" cy="136" r="7" fill="#FFCBD4" />
-      </g>
-    </svg>
-  );
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src="/art/hero.webp" alt="오호리 공원과 후쿠오카 타워, 고양이 두 마리" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "70% center", display: "block" }} />;
 }
 
 // 지도 위에서도 쓰는 작은 아이콘 (중심이 0,0)
@@ -120,7 +49,7 @@ export function RouteMap({ stops, labels = false }: { stops: Stop[]; labels?: bo
       <path d="M0 70q50 14 92-4t88 4M62 0q-8 60 24 140" fill="none" stroke="#fff" strokeWidth="6" />
       <path d={path} fill="none" stroke="#E58E78" strokeWidth="2.200" strokeDasharray="1 6" strokeLinecap="round" />
       {stops.slice(0, spots.length).map((s, i) => (
-        <g key={s.name} transform={`translate(${spots[i][0]} ${spots[i][1]})`}>
+        <g key={`${i}-${s.name}`} transform={`translate(${spots[i][0]} ${spots[i][1]})`}>
           <circle r="16" fill="#fff" opacity=".85" />
           <g transform="scale(.85)"><Icon name={s.icon} /></g>
           {labels && <text y="25" textAnchor="middle" fontSize="7.500" fontWeight="700" fill="#3E3835" stroke="#fff" strokeWidth="2.500" paintOrder="stroke">{i + 1}. {s.name}</text>}

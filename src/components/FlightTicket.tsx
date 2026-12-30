@@ -25,7 +25,7 @@ const P = {
   border: "#E4E1D9",
   btn: "#303C35",
   white: "#ffffff",
-  blue: "#2563EB",
+  blue: "#6B55B5",
 } as const;
 
 const DEFAULT_FLIGHTS: FlightInfo[] = [

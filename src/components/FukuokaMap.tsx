@@ -144,7 +144,7 @@ export function FukuokaMap({ pins = [], day = 1, variant = "full" }: Props) {
           id: "route-line",
           type: "line",
           source: "route",
-          paint: { "line-color": "#243746", "line-width": 2.5, "line-opacity": 0.5, "line-dasharray": [3, 4] },
+          paint: { "line-color": "#B85C45", "line-width": 2.5, "line-opacity": 0.5, "line-dasharray": [3, 4] },
         });
         setReady(true);
       });
@@ -195,10 +195,10 @@ export function FukuokaMap({ pins = [], day = 1, variant = "full" }: Props) {
         if (pin.category) {
           const pinUri = getPinDataUri(pin.category);
           el.innerHTML = `<img src="${pinUri}" alt="${pin.emoji}" style="width:48px;height:62px;display:block;filter:drop-shadow(0 2px 4px rgba(0,0,0,0.12));transition:transform 0.15s"/>` +
-            `<span style="position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:#243746;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid white;box-shadow:0 1px 3px rgba(0,0,0,0.2)">${num}</span>`;
+            `<span style="position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:#B85C45;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid white;box-shadow:0 1px 3px rgba(0,0,0,0.2)">${num}</span>`;
         } else {
           el.innerHTML = `<span class="ct-pin-emoji">${pin.emoji}</span>` +
-            `<span style="position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:#243746;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid white">${num}</span>`;
+            `<span style="position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:#B85C45;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid white">${num}</span>`;
         }
         el.style.position = "relative";
 
@@ -221,7 +221,7 @@ export function FukuokaMap({ pins = [], day = 1, variant = "full" }: Props) {
         const popup = new Popup({ offset: 30, closeButton: true, closeOnClick: true, maxWidth: "200px" }).setHTML(
           `<div style="font-family:'Pretendard Variable',system-ui,sans-serif;padding:2px">
              ${photoHtml}
-             <strong style="font-size:13px;color:#243746">${pin.name}</strong>
+             <strong style="font-size:13px;color:#B85C45">${pin.name}</strong>
              <br/><span style="color:#838280;font-size:11px">${pin.kind}</span>
              <br/><a href="${gmapsUrl}" target="_blank" rel="noopener" style="color:#1A73E8;font-size:11px;font-weight:600;text-decoration:none">📍 구글 지도에서 보기</a>
            </div>`
